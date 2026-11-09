@@ -1,0 +1,961 @@
+protocol,holdout,seed,q,theta,level,benign->benign,benign->known,benign->unknown,known->benign,known->known,known->unknown,heldout->benign,heldout->known,heldout->unknown
+P1_orig,Write below root,0,0.95,43.51218736981521,event,11938,0,538,0,0,88,0,0,891
+P1_orig,Write below root,0,0.95,43.51218736981521,unique,5509,0,336,0,0,55,0,0,499
+P1_orig,Write below root,0,0.975,43.51218736981521,event,11938,0,538,0,0,88,0,0,891
+P1_orig,Write below root,0,0.975,43.51218736981521,unique,5509,0,336,0,0,55,0,0,499
+P1_orig,Write below root,0,0.99,181.15252449721532,event,12303,0,173,0,1,87,0,5,886
+P1_orig,Write below root,0,0.99,181.15252449721532,unique,5737,0,108,0,1,54,0,3,496
+P1_orig,Write below root,0,0.995,343.0433874684517,event,12320,0,156,0,40,48,0,329,562
+P1_orig,Write below root,0,0.995,343.0433874684517,unique,5750,0,95,0,30,25,0,204,295
+P1_orig,Write below root,1,0.95,46.59590476304931,event,11713,0,118,0,0,93,0,0,891
+P1_orig,Write below root,1,0.95,46.59590476304931,unique,5438,0,65,0,0,59,0,0,499
+P1_orig,Write below root,1,0.975,72.69367196943,event,11765,0,66,0,0,93,0,0,891
+P1_orig,Write below root,1,0.975,72.69367196943,unique,5439,0,64,0,0,59,0,0,499
+P1_orig,Write below root,1,0.99,151.74902327761984,event,11821,0,10,0,4,89,0,36,855
+P1_orig,Write below root,1,0.99,151.74902327761984,unique,5495,0,8,0,4,55,0,17,482
+P1_orig,Write below root,1,0.995,269.90155414794924,event,11821,0,10,0,52,41,0,433,458
+P1_orig,Write below root,1,0.995,269.90155414794924,unique,5495,0,8,0,37,22,0,257,242
+P1_orig,Write below root,2,0.95,70.90534510439267,event,11361,0,696,0,0,95,0,0,891
+P1_orig,Write below root,2,0.95,70.90534510439267,unique,5192,0,523,0,0,67,0,0,499
+P1_orig,Write below root,2,0.975,73.04934910836327,event,11756,0,301,0,0,95,0,0,891
+P1_orig,Write below root,2,0.975,73.04934910836327,unique,5587,0,128,0,0,67,0,0,499
+P1_orig,Write below root,2,0.99,130.2648137203845,event,11803,0,254,0,0,95,0,5,886
+P1_orig,Write below root,2,0.99,130.2648137203845,unique,5591,0,124,0,0,67,0,3,496
+P1_orig,Write below root,2,0.995,294.7013721948628,event,11808,0,249,0,44,51,0,316,575
+P1_orig,Write below root,2,0.995,294.7013721948628,unique,5596,0,119,0,27,40,0,189,310
+P1_orig,Write below root,3,0.95,49.10357049748658,event,11842,0,395,0,0,86,0,0,891
+P1_orig,Write below root,3,0.95,49.10357049748658,unique,5301,0,361,0,0,50,0,0,499
+P1_orig,Write below root,3,0.975,49.35647798935989,event,11919,0,318,0,0,86,0,0,891
+P1_orig,Write below root,3,0.975,49.35647798935989,unique,5378,0,284,0,0,50,0,0,499
+P1_orig,Write below root,3,0.99,52.72867804186865,event,12051,0,186,0,0,86,0,0,891
+P1_orig,Write below root,3,0.99,52.72867804186865,unique,5510,0,152,0,0,50,0,0,499
+P1_orig,Write below root,3,0.995,272.4117516613276,event,12229,0,8,0,46,40,0,442,449
+P1_orig,Write below root,3,0.995,272.4117516613276,unique,5658,0,4,0,31,19,0,264,235
+P1_orig,Write below root,4,0.95,37.30779610724906,event,11823,0,758,0,0,90,0,0,891
+P1_orig,Write below root,4,0.95,37.30779610724906,unique,5395,0,592,0,0,60,0,0,499
+P1_orig,Write below root,4,0.975,37.37883281909228,event,11877,0,704,0,0,90,0,0,891
+P1_orig,Write below root,4,0.975,37.37883281909228,unique,5449,0,538,0,0,60,0,0,499
+P1_orig,Write below root,4,0.99,74.44768510123592,event,12120,0,461,0,0,90,0,0,891
+P1_orig,Write below root,4,0.99,74.44768510123592,unique,5603,0,384,0,0,60,0,0,499
+P1_orig,Write below root,4,0.995,358.0009862191391,event,12481,0,100,0,53,37,0,285,606
+P1_orig,Write below root,4,0.995,358.0009862191391,unique,5917,0,70,0,39,21,0,170,329
+P1_orig,Launch Privileged Container,0,0.95,43.00662124344361,event,11914,0,531,0,0,242,0,0,194
+P1_orig,Launch Privileged Container,0,0.95,43.00662124344361,unique,5474,0,406,0,0,186,0,0,140
+P1_orig,Launch Privileged Container,0,0.975,127.0933992555344,event,12200,0,245,0,0,242,0,0,194
+P1_orig,Launch Privileged Container,0,0.975,127.0933992555344,unique,5744,0,136,0,0,186,0,0,140
+P1_orig,Launch Privileged Container,0,0.99,247.10904591522794,event,12300,0,145,0,117,125,0,65,129
+P1_orig,Launch Privileged Container,0,0.99,247.10904591522794,unique,5795,0,85,0,89,97,0,50,90
+P1_orig,Launch Privileged Container,0,0.995,413.18009999165577,event,12302,0,143,0,173,69,0,122,72
+P1_orig,Launch Privileged Container,0,0.995,413.18009999165577,unique,5797,0,83,0,132,54,0,86,54
+P1_orig,Launch Privileged Container,1,0.95,68.01131797127796,event,11551,0,225,0,0,247,0,0,194
+P1_orig,Launch Privileged Container,1,0.95,68.01131797127796,unique,5281,0,174,0,0,185,0,0,140
+P1_orig,Launch Privileged Container,1,0.975,118.86935548044325,event,11724,0,52,0,13,234,0,8,186
+P1_orig,Launch Privileged Container,1,0.975,118.86935548044325,unique,5405,0,50,0,8,177,0,8,132
+P1_orig,Launch Privileged Container,1,0.99,242.9042326736312,event,11768,0,8,0,138,109,0,108,86
+P1_orig,Launch Privileged Container,1,0.99,242.9042326736312,unique,5449,0,6,0,100,85,0,77,63
+P1_orig,Launch Privileged Container,1,0.995,360.61794565660733,event,11768,0,8,0,194,53,0,139,55
+P1_orig,Launch Privileged Container,1,0.995,360.61794565660733,unique,5449,0,6,0,146,39,0,101,39
+P1_orig,Launch Privileged Container,2,0.95,66.23999757312542,event,11704,0,353,0,0,239,0,0,194
+P1_orig,Launch Privileged Container,2,0.95,66.23999757312542,unique,5502,0,174,0,0,189,0,0,140
+P1_orig,Launch Privileged Container,2,0.975,110.58371050642526,event,11753,0,304,0,9,230,0,4,190
+P1_orig,Launch Privileged Container,2,0.975,110.58371050642526,unique,5549,0,127,0,8,181,0,4,136
+P1_orig,Launch Privileged Container,2,0.99,307.12355440485715,event,11830,0,227,0,169,70,0,125,69
+P1_orig,Launch Privileged Container,2,0.99,307.12355440485715,unique,5578,0,98,0,133,56,0,92,48
+P1_orig,Launch Privileged Container,2,0.995,463.75771812332226,event,11830,0,227,0,182,57,0,138,56
+P1_orig,Launch Privileged Container,2,0.995,463.75771812332226,unique,5578,0,98,0,144,45,0,98,42
+P1_orig,Launch Privileged Container,3,0.95,31.77448245232418,event,11979,0,174,0,0,238,0,0,194
+P1_orig,Launch Privileged Container,3,0.95,31.77448245232418,unique,5519,0,140,0,0,185,0,0,140
+P1_orig,Launch Privileged Container,3,0.975,72.33132869429684,event,12130,0,23,0,0,238,0,0,194
+P1_orig,Launch Privileged Container,3,0.975,72.33132869429684,unique,5655,0,4,0,0,185,0,0,140
+P1_orig,Launch Privileged Container,3,0.99,87.02850180439418,event,12146,0,7,0,0,238,0,0,194
+P1_orig,Launch Privileged Container,3,0.99,87.02850180439418,unique,5656,0,3,0,0,185,0,0,140
+P1_orig,Launch Privileged Container,3,0.995,281.7466580669391,event,12146,0,7,0,74,164,0,42,152
+P1_orig,Launch Privileged Container,3,0.995,281.7466580669391,unique,5656,0,3,0,57,128,0,32,108
+P1_orig,Launch Privileged Container,4,0.95,54.25720964201109,event,11885,0,307,0,0,213,0,0,194
+P1_orig,Launch Privileged Container,4,0.95,54.25720964201109,unique,5529,0,245,0,0,171,0,0,140
+P1_orig,Launch Privileged Container,4,0.975,54.25720964201109,event,11885,0,307,0,0,213,0,0,194
+P1_orig,Launch Privileged Container,4,0.975,54.25720964201109,unique,5529,0,245,0,0,171,0,0,140
+P1_orig,Launch Privileged Container,4,0.99,369.3193688134275,event,12051,0,141,0,133,80,0,86,108
+P1_orig,Launch Privileged Container,4,0.99,369.3193688134275,unique,5693,0,81,0,111,60,0,64,76
+P1_orig,Launch Privileged Container,4,0.995,578.9362364450305,event,12130,0,62,0,184,29,0,127,67
+P1_orig,Launch Privileged Container,4,0.995,578.9362364450305,unique,5724,0,50,0,150,21,0,92,48
+P1_orig,Launch Sensitive Mount Container,0,0.95,57.566982207181596,event,12101,0,332,0,0,267,0,0,175
+P1_orig,Launch Sensitive Mount Container,0,0.95,57.566982207181596,unique,5740,0,126,0,0,204,0,0,134
+P1_orig,Launch Sensitive Mount Container,0,0.975,57.566982207181596,event,12101,0,332,0,0,267,0,0,175
+P1_orig,Launch Sensitive Mount Container,0,0.975,57.566982207181596,unique,5740,0,126,0,0,204,0,0,134
+P1_orig,Launch Sensitive Mount Container,0,0.99,281.05954011131445,event,12277,0,156,0,97,170,0,70,105
+P1_orig,Launch Sensitive Mount Container,0,0.99,281.05954011131445,unique,5772,0,94,0,81,123,0,53,81
+P1_orig,Launch Sensitive Mount Container,0,0.995,380.59730141339844,event,12281,0,152,0,180,87,0,113,62
+P1_orig,Launch Sensitive Mount Container,0,0.995,380.59730141339844,unique,5776,0,90,0,138,66,0,87,47
+P1_orig,Launch Sensitive Mount Container,1,0.95,38.35573440875149,event,11635,0,120,0,0,251,0,0,175
+P1_orig,Launch Sensitive Mount Container,1,0.95,38.35573440875149,unique,5433,0,74,0,0,175,0,0,134
+P1_orig,Launch Sensitive Mount Container,1,0.975,70.51315314289523,event,11690,0,65,0,0,251,0,0,175
+P1_orig,Launch Sensitive Mount Container,1,0.975,70.51315314289523,unique,5488,0,19,0,0,175,0,0,134
+P1_orig,Launch Sensitive Mount Container,1,0.99,303.2640918121232,event,11747,0,8,0,105,146,0,82,93
+P1_orig,Launch Sensitive Mount Container,1,0.99,303.2640918121232,unique,5501,0,6,0,73,102,0,65,69
+P1_orig,Launch Sensitive Mount Container,1,0.995,452.62271104634385,event,11747,0,8,0,185,66,0,137,38
+P1_orig,Launch Sensitive Mount Container,1,0.995,452.62271104634385,unique,5501,0,6,0,127,48,0,103,31
+P1_orig,Launch Sensitive Mount Container,2,0.95,43.95464000290213,event,11653,0,365,0,0,273,0,0,175
+P1_orig,Launch Sensitive Mount Container,2,0.95,43.95464000290213,unique,5486,0,182,0,0,218,0,0,134
+P1_orig,Launch Sensitive Mount Container,2,0.975,75.99829524799495,event,11708,0,310,0,0,273,0,0,175
+P1_orig,Launch Sensitive Mount Container,2,0.975,75.99829524799495,unique,5541,0,127,0,0,218,0,0,134
+P1_orig,Launch Sensitive Mount Container,2,0.99,267.8206646164772,event,11788,0,230,0,157,116,0,70,105
+P1_orig,Launch Sensitive Mount Container,2,0.99,267.8206646164772,unique,5564,0,104,0,123,95,0,58,76
+P1_orig,Launch Sensitive Mount Container,2,0.995,445.28024334169646,event,11868,0,150,0,211,62,0,131,44
+P1_orig,Launch Sensitive Mount Container,2,0.995,445.28024334169646,unique,5580,0,88,0,167,51,0,102,32
+P1_orig,Launch Sensitive Mount Container,3,0.95,40.84120306848878,event,11931,0,273,0,0,235,0,0,175
+P1_orig,Launch Sensitive Mount Container,3,0.95,40.84120306848878,unique,5510,0,205,0,0,188,0,0,134
+P1_orig,Launch Sensitive Mount Container,3,0.975,77.30895052300079,event,12037,0,167,0,0,235,0,0,175
+P1_orig,Launch Sensitive Mount Container,3,0.975,77.30895052300079,unique,5552,0,163,0,0,188,0,0,134
+P1_orig,Launch Sensitive Mount Container,3,0.99,83.42403187638513,event,12172,0,32,0,0,235,0,0,175
+P1_orig,Launch Sensitive Mount Container,3,0.99,83.42403187638513,unique,5687,0,28,0,0,188,0,0,134
+P1_orig,Launch Sensitive Mount Container,3,0.995,185.94402633684632,event,12197,0,7,0,65,170,0,47,128
+P1_orig,Launch Sensitive Mount Container,3,0.995,185.94402633684632,unique,5712,0,3,0,55,133,0,44,90
+P1_orig,Launch Sensitive Mount Container,4,0.95,40.404069816603084,event,11853,0,340,0,0,242,0,0,175
+P1_orig,Launch Sensitive Mount Container,4,0.95,40.404069816603084,unique,5625,0,179,0,0,185,0,0,134
+P1_orig,Launch Sensitive Mount Container,4,0.975,118.38851172170644,event,11943,0,250,0,0,242,0,0,175
+P1_orig,Launch Sensitive Mount Container,4,0.975,118.38851172170644,unique,5679,0,125,0,0,185,0,0,134
+P1_orig,Launch Sensitive Mount Container,4,0.99,291.2430950731417,event,11958,0,235,0,133,109,0,74,101
+P1_orig,Launch Sensitive Mount Container,4,0.99,291.2430950731417,unique,5694,0,110,0,101,84,0,57,77
+P1_orig,Launch Sensitive Mount Container,4,0.995,448.8475295800807,event,11958,0,235,0,201,41,0,129,46
+P1_orig,Launch Sensitive Mount Container,4,0.995,448.8475295800807,unique,5694,0,110,0,151,34,0,99,35
+P1_orig,Modify binary dirs,0,0.95,60.21862422660945,event,11766,0,667,0,0,293,0,0,37
+P1_orig,Modify binary dirs,0,0.95,60.21862422660945,unique,5405,0,461,0,0,243,0,0,20
+P1_orig,Modify binary dirs,0,0.975,88.29996530946984,event,12185,0,248,0,0,293,0,0,37
+P1_orig,Modify binary dirs,0,0.975,88.29996530946984,unique,5746,0,120,0,0,243,0,0,20
+P1_orig,Modify binary dirs,0,0.99,439.74213118687476,event,12271,0,162,0,151,142,0,37,0
+P1_orig,Modify binary dirs,0,0.99,439.74213118687476,unique,5769,0,97,0,126,117,0,20,0
+P1_orig,Modify binary dirs,0,0.995,582.0194605197481,event,12275,0,158,0,219,74,0,37,0
+P1_orig,Modify binary dirs,0,0.995,582.0194605197481,unique,5770,0,96,0,183,60,0,20,0
+P1_orig,Modify binary dirs,1,0.95,54.66178558041574,event,11746,0,9,0,0,275,0,0,37
+P1_orig,Modify binary dirs,1,0.95,54.66178558041574,unique,5500,0,7,0,0,221,0,0,20
+P1_orig,Modify binary dirs,1,0.975,86.79808044647142,event,11746,0,9,0,0,275,0,0,37
+P1_orig,Modify binary dirs,1,0.975,86.79808044647142,unique,5500,0,7,0,0,221,0,0,20
+P1_orig,Modify binary dirs,1,0.99,268.77587210876584,event,11749,0,6,0,163,112,0,35,2
+P1_orig,Modify binary dirs,1,0.99,268.77587210876584,unique,5502,0,5,0,126,95,0,19,1
+P1_orig,Modify binary dirs,1,0.995,474.7173926574059,event,11749,0,6,0,209,66,0,37,0
+P1_orig,Modify binary dirs,1,0.995,474.7173926574059,unique,5502,0,5,0,166,55,0,20,0
+P1_orig,Modify binary dirs,2,0.95,40.61618907279082,event,11762,0,256,0,0,300,0,0,37
+P1_orig,Modify binary dirs,2,0.95,40.61618907279082,unique,5544,0,124,0,0,253,0,0,20
+P1_orig,Modify binary dirs,2,0.975,54.96568957104462,event,11766,0,252,0,0,300,0,0,37
+P1_orig,Modify binary dirs,2,0.975,54.96568957104462,unique,5548,0,120,0,0,253,0,0,20
+P1_orig,Modify binary dirs,2,0.99,331.4742072537301,event,11956,0,62,0,168,132,0,34,3
+P1_orig,Modify binary dirs,2,0.99,331.4742072537301,unique,5610,0,58,0,137,116,0,18,2
+P1_orig,Modify binary dirs,2,0.995,603.9829928377367,event,11958,0,60,0,242,58,0,37,0
+P1_orig,Modify binary dirs,2,0.995,603.9829928377367,unique,5612,0,56,0,203,50,0,20,0
+P1_orig,Modify binary dirs,3,0.95,38.337200935491914,event,11912,0,292,0,0,260,0,0,37
+P1_orig,Modify binary dirs,3,0.95,38.337200935491914,unique,5506,0,209,0,0,217,0,0,20
+P1_orig,Modify binary dirs,3,0.975,73.47292915532657,event,12106,0,98,0,0,260,0,0,37
+P1_orig,Modify binary dirs,3,0.975,73.47292915532657,unique,5685,0,30,0,0,217,0,0,20
+P1_orig,Modify binary dirs,3,0.99,86.62583703746091,event,12172,0,32,0,0,260,0,0,37
+P1_orig,Modify binary dirs,3,0.99,86.62583703746091,unique,5687,0,28,0,0,217,0,0,20
+P1_orig,Modify binary dirs,3,0.995,274.86647779094676,event,12197,0,7,0,106,154,0,35,2
+P1_orig,Modify binary dirs,3,0.995,274.86647779094676,unique,5712,0,3,0,88,129,0,19,1
+P1_orig,Modify binary dirs,4,0.95,55.32617498112756,event,11935,0,258,0,0,269,0,0,37
+P1_orig,Modify binary dirs,4,0.95,55.32617498112756,unique,5644,0,160,0,0,228,0,0,20
+P1_orig,Modify binary dirs,4,0.975,160.04312034979174,event,12000,0,193,0,23,246,0,0,37
+P1_orig,Modify binary dirs,4,0.975,160.04312034979174,unique,5707,0,97,0,20,208,0,0,20
+P1_orig,Modify binary dirs,4,0.99,348.69330326864826,event,12054,0,139,0,163,106,0,34,3
+P1_orig,Modify binary dirs,4,0.99,348.69330326864826,unique,5720,0,84,0,139,89,0,17,3
+P1_orig,Modify binary dirs,4,0.995,527.7548714655895,event,12067,0,126,0,229,40,0,36,1
+P1_orig,Modify binary dirs,4,0.995,527.7548714655895,unique,5726,0,78,0,194,34,0,19,1
+P1_orig,Write below binary dir,0,0.95,58.20826070981909,event,12224,0,209,0,0,294,0,0,37
+P1_orig,Write below binary dir,0,0.95,58.20826070981909,unique,5752,0,114,0,0,244,0,0,19
+P1_orig,Write below binary dir,0,0.975,58.20826070981909,event,12224,0,209,0,0,294,0,0,37
+P1_orig,Write below binary dir,0,0.975,58.20826070981909,unique,5752,0,114,0,0,244,0,0,19
+P1_orig,Write below binary dir,0,0.99,498.96207416713924,event,12276,0,157,0,154,140,0,37,0
+P1_orig,Write below binary dir,0,0.99,498.96207416713924,unique,5772,0,94,0,127,117,0,19,0
+P1_orig,Write below binary dir,0,0.995,680.4557288434168,event,12281,0,152,0,232,62,0,37,0
+P1_orig,Write below binary dir,0,0.995,680.4557288434168,unique,5777,0,89,0,192,52,0,19,0
+P1_orig,Write below binary dir,1,0.95,74.29111134016176,event,11627,0,128,0,0,274,0,0,37
+P1_orig,Write below binary dir,1,0.95,74.29111134016176,unique,5425,0,82,0,0,221,0,0,19
+P1_orig,Write below binary dir,1,0.975,74.35090284662428,event,11701,0,54,0,0,274,0,0,37
+P1_orig,Write below binary dir,1,0.975,74.35090284662428,unique,5499,0,8,0,0,221,0,0,19
+P1_orig,Write below binary dir,1,0.99,260.8574669389042,event,11749,0,6,0,152,122,0,37,0
+P1_orig,Write below binary dir,1,0.99,260.8574669389042,unique,5502,0,5,0,123,98,0,19,0
+P1_orig,Write below binary dir,1,0.995,338.39663864420226,event,11749,0,6,0,203,71,0,37,0
+P1_orig,Write below binary dir,1,0.995,338.39663864420226,unique,5502,0,5,0,167,54,0,19,0
+P1_orig,Write below binary dir,2,0.95,47.86121807149985,event,11716,0,302,0,0,300,0,0,37
+P1_orig,Write below binary dir,2,0.95,47.86121807149985,unique,5493,0,175,0,0,260,0,0,19
+P1_orig,Write below binary dir,2,0.975,72.79452937876555,event,11842,0,176,0,0,300,0,0,37
+P1_orig,Write below binary dir,2,0.975,72.79452937876555,unique,5555,0,113,0,0,260,0,0,19
+P1_orig,Write below binary dir,2,0.99,296.34996870250393,event,11862,0,156,0,158,142,0,10,27
+P1_orig,Write below binary dir,2,0.99,296.34996870250393,unique,5562,0,106,0,139,121,0,4,15
+P1_orig,Write below binary dir,2,0.995,540.4080084986829,event,11872,0,146,0,214,86,0,35,2
+P1_orig,Write below binary dir,2,0.995,540.4080084986829,unique,5572,0,96,0,187,73,0,18,1
+P1_orig,Write below binary dir,3,0.95,35.49968898192978,event,12145,0,59,0,0,258,0,0,37
+P1_orig,Write below binary dir,3,0.95,35.49968898192978,unique,5705,0,10,0,0,216,0,0,19
+P1_orig,Write below binary dir,3,0.975,59.48093358142396,event,12177,0,27,0,0,258,0,0,37
+P1_orig,Write below binary dir,3,0.975,59.48093358142396,unique,5707,0,8,0,0,216,0,0,19
+P1_orig,Write below binary dir,3,0.99,81.75360448488422,event,12194,0,10,0,0,258,0,0,37
+P1_orig,Write below binary dir,3,0.99,81.75360448488422,unique,5709,0,6,0,0,216,0,0,19
+P1_orig,Write below binary dir,3,0.995,220.9114115085925,event,12194,0,10,0,86,172,0,7,30
+P1_orig,Write below binary dir,3,0.995,220.9114115085925,unique,5709,0,6,0,76,140,0,1,18
+P1_orig,Write below binary dir,4,0.95,55.753479876830895,event,12018,0,175,0,0,269,0,0,37
+P1_orig,Write below binary dir,4,0.95,55.753479876830895,unique,5691,0,113,0,0,226,0,0,19
+P1_orig,Write below binary dir,4,0.975,55.753479876830895,event,12018,0,175,0,0,269,0,0,37
+P1_orig,Write below binary dir,4,0.975,55.753479876830895,unique,5691,0,113,0,0,226,0,0,19
+P1_orig,Write below binary dir,4,0.99,474.60455178394034,event,12045,0,148,0,162,107,0,4,33
+P1_orig,Write below binary dir,4,0.99,474.60455178394034,unique,5716,0,88,0,138,88,0,3,16
+P1_orig,Write below binary dir,4,0.995,610.7221260589419,event,12046,0,147,0,208,61,0,37,0
+P1_orig,Write below binary dir,4,0.995,610.7221260589419,unique,5717,0,87,0,177,49,0,19,0
+P1_orig,Contact K8S API Server From Container,0,0.95,34.76687747637461,event,12057,0,406,0,0,276,0,0,30
+P1_orig,Contact K8S API Server From Container,0,0.95,34.76687747637461,unique,5710,0,189,0,0,236,0,0,20
+P1_orig,Contact K8S API Server From Container,0,0.975,56.434707153042226,event,12250,0,213,0,0,276,0,0,30
+P1_orig,Contact K8S API Server From Container,0,0.975,56.434707153042226,unique,5778,0,121,0,0,236,0,0,20
+P1_orig,Contact K8S API Server From Container,0,0.99,556.6821503048452,event,12292,0,171,0,186,90,0,30,0
+P1_orig,Contact K8S API Server From Container,0,0.99,556.6821503048452,unique,5790,0,109,0,161,75,0,20,0
+P1_orig,Contact K8S API Server From Container,0,0.995,721.323811471662,event,12296,0,167,0,225,51,0,30,0
+P1_orig,Contact K8S API Server From Container,0,0.995,721.323811471662,unique,5794,0,105,0,193,43,0,20,0
+P1_orig,Contact K8S API Server From Container,1,0.95,52.63231192693121,event,11711,0,63,0,0,281,0,0,30
+P1_orig,Contact K8S API Server From Container,1,0.95,52.63231192693121,unique,5468,0,16,0,0,241,0,0,20
+P1_orig,Contact K8S API Server From Container,1,0.975,72.07696041878924,event,11768,0,6,0,0,281,0,0,30
+P1_orig,Contact K8S API Server From Container,1,0.975,72.07696041878924,unique,5479,0,5,0,0,241,0,0,20
+P1_orig,Contact K8S API Server From Container,1,0.99,294.1726187652833,event,11768,0,6,0,147,134,0,30,0
+P1_orig,Contact K8S API Server From Container,1,0.99,294.1726187652833,unique,5479,0,5,0,126,115,0,20,0
+P1_orig,Contact K8S API Server From Container,1,0.995,366.70170722528513,event,11768,0,6,0,209,72,0,30,0
+P1_orig,Contact K8S API Server From Container,1,0.995,366.70170722528513,unique,5479,0,5,0,178,63,0,20,0
+P1_orig,Contact K8S API Server From Container,2,0.95,54.76184406026,event,11874,0,181,0,0,301,0,0,30
+P1_orig,Contact K8S API Server From Container,2,0.95,54.76184406026,unique,5605,0,117,0,0,246,0,0,20
+P1_orig,Contact K8S API Server From Container,2,0.975,62.283154347751406,event,11876,0,179,0,0,301,0,0,30
+P1_orig,Contact K8S API Server From Container,2,0.975,62.283154347751406,unique,5607,0,115,0,0,246,0,0,20
+P1_orig,Contact K8S API Server From Container,2,0.99,173.59318886692517,event,11898,0,157,0,154,147,0,30,0
+P1_orig,Contact K8S API Server From Container,2,0.99,173.59318886692517,unique,5628,0,94,0,125,121,0,20,0
+P1_orig,Contact K8S API Server From Container,2,0.995,494.4121876153754,event,11995,0,60,0,225,76,0,30,0
+P1_orig,Contact K8S API Server From Container,2,0.995,494.4121876153754,unique,5664,0,58,0,182,64,0,20,0
+P1_orig,Contact K8S API Server From Container,3,0.95,40.269601906767036,event,11894,0,290,0,0,273,0,0,30
+P1_orig,Contact K8S API Server From Container,3,0.95,40.269601906767036,unique,5480,0,205,0,0,221,0,0,20
+P1_orig,Contact K8S API Server From Container,3,0.975,54.23438065942534,event,12045,0,139,0,0,273,0,0,30
+P1_orig,Contact K8S API Server From Container,3,0.975,54.23438065942534,unique,5616,0,69,0,0,221,0,0,20
+P1_orig,Contact K8S API Server From Container,3,0.99,136.02472817575813,event,12064,0,120,0,19,254,0,15,15
+P1_orig,Contact K8S API Server From Container,3,0.99,136.02472817575813,unique,5620,0,65,0,17,204,0,9,11
+P1_orig,Contact K8S API Server From Container,3,0.995,191.11623935300148,event,12177,0,7,0,104,169,0,27,3
+P1_orig,Contact K8S API Server From Container,3,0.995,191.11623935300148,unique,5682,0,3,0,82,139,0,18,2
+P1_orig,Contact K8S API Server From Container,4,0.95,56.27800590667188,event,11907,0,284,0,0,260,0,0,30
+P1_orig,Contact K8S API Server From Container,4,0.95,56.27800590667188,unique,5644,0,183,0,0,217,0,0,20
+P1_orig,Contact K8S API Server From Container,4,0.975,178.9168758177284,event,12034,0,157,0,12,248,0,0,30
+P1_orig,Contact K8S API Server From Container,4,0.975,178.9168758177284,unique,5733,0,94,0,11,206,0,0,20
+P1_orig,Contact K8S API Server From Container,4,0.99,495.77198384938896,event,12099,0,92,0,162,98,0,30,0
+P1_orig,Contact K8S API Server From Container,4,0.99,495.77198384938896,unique,5762,0,65,0,140,77,0,20,0
+P1_orig,Contact K8S API Server From Container,4,0.995,742.3265137617083,event,12119,0,72,0,206,54,0,30,0
+P1_orig,Contact K8S API Server From Container,4,0.995,742.3265137617083,unique,5772,0,55,0,175,42,0,20,0
+P1_podex,Write below root,0,0.95,19.19971681678029,event,11325,0,12735,0,0,130,0,0,891
+P1_podex,Write below root,0,0.95,19.19971681678029,unique,5187,0,1267,0,0,73,0,0,499
+P1_podex,Write below root,0,0.975,19.395184671081324,event,11694,0,12366,0,0,130,0,0,891
+P1_podex,Write below root,0,0.975,19.395184671081324,unique,5556,0,898,0,0,73,0,0,499
+P1_podex,Write below root,0,0.99,190.9230137398543,event,12279,0,11781,0,7,123,0,22,869
+P1_podex,Write below root,0,0.99,190.9230137398543,unique,6086,0,368,0,7,66,0,19,480
+P1_podex,Write below root,0,0.995,398.18825491421876,event,14239,0,9821,0,65,65,0,336,555
+P1_podex,Write below root,0,0.995,398.18825491421876,unique,6425,0,29,0,39,34,0,214,285
+P1_podex,Write below root,1,0.95,2282.3413982719853,event,11855,0,0,0,68,0,271,425,195
+P1_podex,Write below root,1,0.95,2282.3413982719853,unique,5528,0,0,0,44,0,128,260,111
+P1_podex,Write below root,1,0.975,2282.3413982719853,event,11855,0,0,0,68,0,271,425,195
+P1_podex,Write below root,1,0.975,2282.3413982719853,unique,5528,0,0,0,44,0,128,260,111
+P1_podex,Write below root,1,0.99,2282.3413982719853,event,11855,0,0,0,68,0,271,425,195
+P1_podex,Write below root,1,0.99,2282.3413982719853,unique,5528,0,0,0,44,0,128,260,111
+P1_podex,Write below root,1,0.995,2282.3413982719853,event,11855,0,0,0,68,0,271,425,195
+P1_podex,Write below root,1,0.995,2282.3413982719853,unique,5528,0,0,0,44,0,128,260,111
+P1_podex,Write below root,2,0.95,1977.5932601247036,event,12164,51,1,0,56,1,20,574,297
+P1_podex,Write below root,2,0.95,1977.5932601247036,unique,5783,8,1,0,36,1,6,350,143
+P1_podex,Write below root,2,0.975,1977.5932601247036,event,12164,51,1,0,56,1,20,574,297
+P1_podex,Write below root,2,0.975,1977.5932601247036,unique,5783,8,1,0,36,1,6,350,143
+P1_podex,Write below root,2,0.99,1977.5932601247036,event,12164,51,1,0,56,1,20,574,297
+P1_podex,Write below root,2,0.99,1977.5932601247036,unique,5783,8,1,0,36,1,6,350,143
+P1_podex,Write below root,2,0.995,1977.5932601247036,event,12164,51,1,0,56,1,20,574,297
+P1_podex,Write below root,2,0.995,1977.5932601247036,unique,5783,8,1,0,36,1,6,350,143
+P1_podex,Write below root,3,0.95,19.129869125169215,event,11492,0,12550,0,0,117,0,0,891
+P1_podex,Write below root,3,0.95,19.129869125169215,unique,5217,0,1080,0,0,61,0,0,499
+P1_podex,Write below root,3,0.975,20.934841998361367,event,11659,0,12383,0,0,117,0,0,891
+P1_podex,Write below root,3,0.975,20.934841998361367,unique,5384,0,913,0,0,61,0,0,499
+P1_podex,Write below root,3,0.99,185.06338458158802,event,11765,0,12277,0,20,97,0,123,768
+P1_podex,Write below root,3,0.99,185.06338458158802,unique,5445,0,852,0,13,48,0,80,419
+P1_podex,Write below root,3,0.995,391.47742663446206,event,13566,0,10476,0,74,43,0,422,469
+P1_podex,Write below root,3,0.995,391.47742663446206,unique,5791,0,506,0,41,20,0,263,236
+P1_podex,Write below root,4,0.95,15.442847868450139,event,11502,0,12572,0,0,131,0,0,891
+P1_podex,Write below root,4,0.95,15.442847868450139,unique,5287,0,1103,0,0,71,0,0,499
+P1_podex,Write below root,4,0.975,24.956495386198885,event,11697,0,12377,0,0,131,0,0,891
+P1_podex,Write below root,4,0.975,24.956495386198885,unique,5482,0,908,0,0,71,0,0,499
+P1_podex,Write below root,4,0.99,160.24621654028877,event,11805,0,12269,0,0,131,0,0,891
+P1_podex,Write below root,4,0.99,160.24621654028877,unique,5543,0,847,0,0,71,0,0,499
+P1_podex,Write below root,4,0.995,441.9258317968595,event,13154,0,10920,0,49,82,0,126,765
+P1_podex,Write below root,4,0.995,441.9258317968595,unique,5881,0,509,0,31,40,0,88,411
+P1_podex,Launch Privileged Container,0,0.95,45.32753891457182,event,23429,0,631,0,0,83,0,0,194
+P1_podex,Launch Privileged Container,0,0.95,45.32753891457182,unique,6219,0,235,0,0,64,0,0,140
+P1_podex,Launch Privileged Container,0,0.975,45.32753891457182,event,23429,0,631,0,0,83,0,0,194
+P1_podex,Launch Privileged Container,0,0.975,45.32753891457182,unique,6219,0,235,0,0,64,0,0,140
+P1_podex,Launch Privileged Container,0,0.99,82.98739713838766,event,23845,0,215,0,0,83,0,0,194
+P1_podex,Launch Privileged Container,0,0.99,82.98739713838766,unique,6420,0,34,0,0,64,0,0,140
+P1_podex,Launch Privileged Container,0,0.995,584.9808684024626,event,24019,0,41,0,56,27,0,128,66
+P1_podex,Launch Privileged Container,0,0.995,584.9808684024626,unique,6425,0,29,0,42,22,0,90,50
+P1_podex,Launch Privileged Container,1,0.95,37.924579035495114,event,11652,0,203,0,0,45,0,0,194
+P1_podex,Launch Privileged Container,1,0.95,37.924579035495114,unique,5399,0,129,0,0,24,0,0,140
+P1_podex,Launch Privileged Container,1,0.975,37.924579035495114,event,11652,0,203,0,0,45,0,0,194
+P1_podex,Launch Privileged Container,1,0.975,37.924579035495114,unique,5399,0,129,0,0,24,0,0,140
+P1_podex,Launch Privileged Container,1,0.99,123.24818750867641,event,11802,0,53,0,5,40,0,27,167
+P1_podex,Launch Privileged Container,1,0.99,123.24818750867641,unique,5497,0,31,0,2,22,0,19,121
+P1_podex,Launch Privileged Container,1,0.995,341.11338657751713,event,11826,0,29,0,34,11,0,128,66
+P1_podex,Launch Privileged Container,1,0.995,341.11338657751713,unique,5511,0,17,0,19,5,0,92,48
+P1_podex,Launch Privileged Container,2,0.95,44.531283000934714,event,12000,0,216,0,0,43,0,0,194
+P1_podex,Launch Privileged Container,2,0.95,44.531283000934714,unique,5619,0,173,0,0,28,0,0,140
+P1_podex,Launch Privileged Container,2,0.975,44.531283000934714,event,12000,0,216,0,0,43,0,0,194
+P1_podex,Launch Privileged Container,2,0.975,44.531283000934714,unique,5619,0,173,0,0,28,0,0,140
+P1_podex,Launch Privileged Container,2,0.99,44.531283000934714,event,12000,0,216,0,0,43,0,0,194
+P1_podex,Launch Privileged Container,2,0.99,44.531283000934714,unique,5619,0,173,0,0,28,0,0,140
+P1_podex,Launch Privileged Container,2,0.995,333.0683989521936,event,12179,1,36,0,31,12,0,152,42
+P1_podex,Launch Privileged Container,2,0.995,333.0683989521936,unique,5764,1,27,0,20,8,0,105,35
+P1_podex,Launch Privileged Container,3,0.95,48.34508017896023,event,23708,0,334,0,0,71,0,0,194
+P1_podex,Launch Privileged Container,3,0.95,48.34508017896023,unique,6245,0,52,0,0,53,0,0,140
+P1_podex,Launch Privileged Container,3,0.975,48.34508017896023,event,23708,0,334,0,0,71,0,0,194
+P1_podex,Launch Privileged Container,3,0.975,48.34508017896023,unique,6245,0,52,0,0,53,0,0,140
+P1_podex,Launch Privileged Container,3,0.99,89.687004088017,event,23972,0,70,0,0,71,0,0,194
+P1_podex,Launch Privileged Container,3,0.99,89.687004088017,unique,6249,0,48,0,0,53,0,0,140
+P1_podex,Launch Privileged Container,3,0.995,348.75629825340036,event,23988,0,54,0,46,25,0,118,76
+P1_podex,Launch Privileged Container,3,0.995,348.75629825340036,unique,6256,0,41,0,37,16,0,87,53
+P1_podex,Launch Privileged Container,4,0.95,58.61865031418401,event,23544,0,530,0,0,86,0,0,194
+P1_podex,Launch Privileged Container,4,0.95,58.61865031418401,unique,6295,0,95,0,0,60,0,0,140
+P1_podex,Launch Privileged Container,4,0.975,58.61865031418401,event,23544,0,530,0,0,86,0,0,194
+P1_podex,Launch Privileged Container,4,0.975,58.61865031418401,unique,6295,0,95,0,0,60,0,0,140
+P1_podex,Launch Privileged Container,4,0.99,151.1209978010262,event,24032,0,42,0,1,85,0,1,193
+P1_podex,Launch Privileged Container,4,0.99,151.1209978010262,unique,6353,0,37,0,1,59,0,1,139
+P1_podex,Launch Privileged Container,4,0.995,231.96912420698905,event,24033,0,41,0,40,46,0,61,133
+P1_podex,Launch Privileged Container,4,0.995,231.96912420698905,unique,6354,0,36,0,29,31,0,43,97
+P1_podex,Launch Sensitive Mount Container,0,0.95,42.69072250797697,event,23586,0,474,0,0,77,0,0,175
+P1_podex,Launch Sensitive Mount Container,0,0.95,42.69072250797697,unique,6213,0,241,0,0,55,0,0,134
+P1_podex,Launch Sensitive Mount Container,0,0.975,48.22827224520868,event,23660,0,400,0,0,77,0,0,175
+P1_podex,Launch Sensitive Mount Container,0,0.975,48.22827224520868,unique,6287,0,167,0,0,55,0,0,134
+P1_podex,Launch Sensitive Mount Container,0,0.99,133.5828428614149,event,24011,0,49,0,0,77,0,0,175
+P1_podex,Launch Sensitive Mount Container,0,0.99,133.5828428614149,unique,6418,0,36,0,0,55,0,0,134
+P1_podex,Launch Sensitive Mount Container,0,0.995,752.1547334414049,event,24024,0,36,0,70,7,0,160,15
+P1_podex,Launch Sensitive Mount Container,0,0.995,752.1547334414049,unique,6425,0,29,0,51,4,0,126,8
+P1_podex,Launch Sensitive Mount Container,1,0.95,49.224959408003855,event,11688,0,167,0,0,53,0,0,175
+P1_podex,Launch Sensitive Mount Container,1,0.95,49.224959408003855,unique,5435,0,93,0,0,34,0,0,134
+P1_podex,Launch Sensitive Mount Container,1,0.975,49.224959408003855,event,11688,0,167,0,0,53,0,0,175
+P1_podex,Launch Sensitive Mount Container,1,0.975,49.224959408003855,unique,5435,0,93,0,0,34,0,0,134
+P1_podex,Launch Sensitive Mount Container,1,0.99,140.86088328447397,event,11805,0,50,0,6,47,0,13,162
+P1_podex,Launch Sensitive Mount Container,1,0.99,140.86088328447397,unique,5498,0,30,0,4,30,0,12,122
+P1_podex,Launch Sensitive Mount Container,1,0.995,395.6428732893665,event,11814,0,41,0,47,6,0,159,16
+P1_podex,Launch Sensitive Mount Container,1,0.995,395.6428732893665,unique,5503,0,25,0,28,6,0,122,12
+P1_podex,Launch Sensitive Mount Container,2,0.95,34.27783782518789,event,11906,0,310,0,0,48,0,0,175
+P1_podex,Launch Sensitive Mount Container,2,0.95,34.27783782518789,unique,5563,0,229,0,0,27,0,0,134
+P1_podex,Launch Sensitive Mount Container,2,0.975,34.27783782518789,event,11906,0,310,0,0,48,0,0,175
+P1_podex,Launch Sensitive Mount Container,2,0.975,34.27783782518789,unique,5563,0,229,0,0,27,0,0,134
+P1_podex,Launch Sensitive Mount Container,2,0.99,114.53133361496234,event,12167,0,49,0,3,45,0,4,171
+P1_podex,Launch Sensitive Mount Container,2,0.99,114.53133361496234,unique,5756,0,36,0,3,24,0,4,130
+P1_podex,Launch Sensitive Mount Container,2,0.995,890.535280689948,event,12190,0,26,0,31,17,0,145,30
+P1_podex,Launch Sensitive Mount Container,2,0.995,890.535280689948,unique,5769,0,23,0,19,8,0,115,19
+P1_podex,Launch Sensitive Mount Container,3,0.95,31.789797120568167,event,23642,0,400,0,0,78,0,0,175
+P1_podex,Launch Sensitive Mount Container,3,0.95,31.789797120568167,unique,6179,0,118,0,0,52,0,0,134
+P1_podex,Launch Sensitive Mount Container,3,0.975,31.789797120568167,event,23642,0,400,0,0,78,0,0,175
+P1_podex,Launch Sensitive Mount Container,3,0.975,31.789797120568167,unique,6179,0,118,0,0,52,0,0,134
+P1_podex,Launch Sensitive Mount Container,3,0.99,205.68334632006517,event,23989,0,53,0,7,71,0,21,154
+P1_podex,Launch Sensitive Mount Container,3,0.99,205.68334632006517,unique,6260,0,37,0,7,45,0,18,116
+P1_podex,Launch Sensitive Mount Container,3,0.995,422.7115882423029,event,24003,1,38,0,42,36,0,105,70
+P1_podex,Launch Sensitive Mount Container,3,0.995,422.7115882423029,unique,6269,1,27,0,33,19,0,86,48
+P1_podex,Launch Sensitive Mount Container,4,0.95,39.82547028021226,event,23151,0,923,0,0,79,0,0,175
+P1_podex,Launch Sensitive Mount Container,4,0.95,39.82547028021226,unique,5869,0,521,0,0,55,0,0,134
+P1_podex,Launch Sensitive Mount Container,4,0.975,40.151915764587784,event,23565,0,509,0,0,79,0,0,175
+P1_podex,Launch Sensitive Mount Container,4,0.975,40.151915764587784,unique,6283,0,107,0,0,55,0,0,134
+P1_podex,Launch Sensitive Mount Container,4,0.99,40.52239270835872,event,23625,0,449,0,0,79,0,0,175
+P1_podex,Launch Sensitive Mount Container,4,0.99,40.52239270835872,unique,6343,0,47,0,0,55,0,0,134
+P1_podex,Launch Sensitive Mount Container,4,0.995,293.204557551903,event,24022,0,52,0,39,40,0,90,85
+P1_podex,Launch Sensitive Mount Container,4,0.995,293.204557551903,unique,6355,0,35,0,30,25,0,74,60
+P1_podex,Modify binary dirs,0,0.95,260.3777647178293,event,15779,0,8268,0,30,100,0,15,22
+P1_podex,Modify binary dirs,0,0.95,260.3777647178293,unique,5609,0,828,0,23,92,0,7,13
+P1_podex,Modify binary dirs,0,0.975,322.38900983090855,event,17862,0,6185,0,43,87,0,21,16
+P1_podex,Modify binary dirs,0,0.975,322.38900983090855,unique,5933,0,504,0,33,82,0,12,8
+P1_podex,Modify binary dirs,0,0.99,816.8089710889575,event,21112,0,2935,4,87,39,0,23,14
+P1_podex,Modify binary dirs,0,0.99,816.8089710889575,unique,6430,0,7,4,73,38,0,14,6
+P1_podex,Modify binary dirs,0,0.995,1418.4976028874366,event,21113,2020,914,5,104,21,0,32,5
+P1_podex,Modify binary dirs,0,0.995,1418.4976028874366,unique,6431,2,4,5,90,20,0,18,2
+P1_podex,Modify binary dirs,1,0.95,454.5716907118572,event,11847,0,9,0,71,10,0,4,33
+P1_podex,Modify binary dirs,1,0.95,454.5716907118572,unique,5527,0,9,0,56,9,0,3,17
+P1_podex,Modify binary dirs,1,0.975,601.6167581740652,event,11847,0,9,0,75,6,0,15,22
+P1_podex,Modify binary dirs,1,0.975,601.6167581740652,unique,5527,0,9,0,59,6,0,8,12
+P1_podex,Modify binary dirs,1,0.99,601.6167581740652,event,11847,0,9,0,75,6,0,15,22
+P1_podex,Modify binary dirs,1,0.99,601.6167581740652,unique,5527,0,9,0,59,6,0,8,12
+P1_podex,Modify binary dirs,1,0.995,601.6167581740652,event,11847,0,9,0,75,6,0,15,22
+P1_podex,Modify binary dirs,1,0.995,601.6167581740652,unique,5527,0,9,0,59,6,0,8,12
+P1_podex,Modify binary dirs,2,0.95,1275.8427412811552,event,12188,31,17,0,70,2,0,22,15
+P1_podex,Modify binary dirs,2,0.95,1275.8427412811552,unique,5809,2,3,0,61,2,0,13,7
+P1_podex,Modify binary dirs,2,0.975,1300.4854238054081,event,12203,31,2,0,70,2,0,24,13
+P1_podex,Modify binary dirs,2,0.975,1300.4854238054081,unique,5810,2,2,0,61,2,0,14,6
+P1_podex,Modify binary dirs,2,0.99,1300.4854238054081,event,12203,31,2,0,70,2,0,24,13
+P1_podex,Modify binary dirs,2,0.99,1300.4854238054081,unique,5810,2,2,0,61,2,0,14,6
+P1_podex,Modify binary dirs,2,0.995,1300.4854238054081,event,12203,31,2,0,70,2,0,24,13
+P1_podex,Modify binary dirs,2,0.995,1300.4854238054081,unique,5810,2,2,0,61,2,0,14,6
+P1_podex,Modify binary dirs,3,0.95,19.997309053895506,event,11513,0,12580,0,0,134,0,0,37
+P1_podex,Modify binary dirs,3,0.95,19.997309053895506,unique,5240,0,1122,0,0,120,0,0,20
+P1_podex,Modify binary dirs,3,0.975,22.579392638390594,event,11713,0,12380,0,0,134,0,0,37
+P1_podex,Modify binary dirs,3,0.975,22.579392638390594,unique,5440,0,922,0,0,120,0,0,20
+P1_podex,Modify binary dirs,3,0.99,170.2079009027451,event,13135,0,10958,0,5,129,0,0,37
+P1_podex,Modify binary dirs,3,0.99,170.2079009027451,unique,5847,0,515,0,5,115,0,0,20
+P1_podex,Modify binary dirs,3,0.995,365.3763347629236,event,21411,0,2682,9,47,78,0,4,33
+P1_podex,Modify binary dirs,3,0.995,365.3763347629236,unique,5872,0,490,9,42,69,0,3,17
+P1_podex,Modify binary dirs,4,0.95,21.715981010654225,event,11685,0,12370,0,0,139,0,0,37
+P1_podex,Modify binary dirs,4,0.95,21.715981010654225,unique,5470,0,904,0,0,116,0,0,20
+P1_podex,Modify binary dirs,4,0.975,21.715981010654225,event,11685,0,12370,0,0,139,0,0,37
+P1_podex,Modify binary dirs,4,0.975,21.715981010654225,unique,5470,0,904,0,0,116,0,0,20
+P1_podex,Modify binary dirs,4,0.99,188.9170394951642,event,17234,0,6821,0,14,125,0,1,36
+P1_podex,Modify binary dirs,4,0.99,188.9170394951642,unique,5854,0,520,0,14,102,0,1,19
+P1_podex,Modify binary dirs,4,0.995,292.07971497796433,event,20196,0,3859,0,46,93,0,10,27
+P1_podex,Modify binary dirs,4,0.995,292.07971497796433,unique,6362,0,12,0,35,81,0,5,15
+P1_podex,Write below binary dir,0,0.95,283.705997578097,event,12887,0,11173,0,34,106,0,14,23
+P1_podex,Write below binary dir,0,0.95,283.705997578097,unique,5943,0,511,0,29,95,0,6,13
+P1_podex,Write below binary dir,0,0.975,728.1325616060859,event,15523,2,8535,1,102,37,0,37,0
+P1_podex,Write below binary dir,0,0.975,728.1325616060859,unique,5970,2,482,1,86,37,0,19,0
+P1_podex,Write below binary dir,0,0.99,1056.7606988836467,event,19510,1406,3144,1,120,19,0,37,0
+P1_podex,Write below binary dir,0,0.99,1056.7606988836467,unique,5977,4,473,1,104,19,0,19,0
+P1_podex,Write below binary dir,0,0.995,1482.9761898430984,event,19978,2502,1580,1,130,9,0,37,0
+P1_podex,Write below binary dir,0,0.995,1482.9761898430984,unique,6442,9,3,1,114,9,0,19,0
+P1_podex,Write below binary dir,1,0.95,619.7783377241323,event,11842,0,13,0,72,6,0,37,0
+P1_podex,Write below binary dir,1,0.95,619.7783377241323,unique,5523,0,5,0,55,6,0,19,0
+P1_podex,Write below binary dir,1,0.975,1178.2120840880862,event,11855,0,0,0,77,1,0,37,0
+P1_podex,Write below binary dir,1,0.975,1178.2120840880862,unique,5528,0,0,0,60,1,0,19,0
+P1_podex,Write below binary dir,1,0.99,1178.2120840880862,event,11855,0,0,0,77,1,0,37,0
+P1_podex,Write below binary dir,1,0.99,1178.2120840880862,unique,5528,0,0,0,60,1,0,19,0
+P1_podex,Write below binary dir,1,0.995,1178.2120840880862,event,11855,0,0,0,77,1,0,37,0
+P1_podex,Write below binary dir,1,0.995,1178.2120840880862,unique,5528,0,0,0,60,1,0,19,0
+P1_podex,Write below binary dir,2,0.95,1430.4593820018508,event,12178,23,15,0,71,0,19,18,0
+P1_podex,Write below binary dir,2,0.95,1430.4593820018508,unique,5768,9,15,0,62,0,9,10,0
+P1_podex,Write below binary dir,2,0.975,1430.4593820018508,event,12178,23,15,0,71,0,19,18,0
+P1_podex,Write below binary dir,2,0.975,1430.4593820018508,unique,5768,9,15,0,62,0,9,10,0
+P1_podex,Write below binary dir,2,0.99,1530.3645340490311,event,12193,23,0,0,71,0,19,18,0
+P1_podex,Write below binary dir,2,0.99,1530.3645340490311,unique,5783,9,0,0,62,0,9,10,0
+P1_podex,Write below binary dir,2,0.995,1530.3645340490311,event,12193,23,0,0,71,0,19,18,0
+P1_podex,Write below binary dir,2,0.995,1530.3645340490311,unique,5783,9,0,0,62,0,9,10,0
+P1_podex,Write below binary dir,3,0.95,18.070108780974916,event,11492,0,12550,0,0,128,0,0,37
+P1_podex,Write below binary dir,3,0.95,18.070108780974916,unique,5217,0,1080,0,0,114,0,0,19
+P1_podex,Write below binary dir,3,0.975,18.50635023436289,event,11659,0,12383,0,0,128,0,0,37
+P1_podex,Write below binary dir,3,0.975,18.50635023436289,unique,5384,0,913,0,0,114,0,0,19
+P1_podex,Write below binary dir,3,0.99,251.97167403699314,event,21595,0,2447,0,44,84,0,7,30
+P1_podex,Write below binary dir,3,0.99,251.97167403699314,unique,5786,0,511,0,42,72,0,1,18
+P1_podex,Write below binary dir,3,0.995,375.9022130301101,event,21631,0,2411,0,79,49,0,37,0
+P1_podex,Write below binary dir,3,0.995,375.9022130301101,unique,5811,0,486,0,74,40,0,19,0
+P1_podex,Write below binary dir,4,0.95,18.82031969891535,event,11503,0,12571,0,0,146,0,0,37
+P1_podex,Write below binary dir,4,0.95,18.82031969891535,unique,5288,0,1102,0,0,123,0,0,19
+P1_podex,Write below binary dir,4,0.975,21.931929149483295,event,11698,0,12376,0,0,146,0,0,37
+P1_podex,Write below binary dir,4,0.975,21.931929149483295,unique,5483,0,907,0,0,123,0,0,19
+P1_podex,Write below binary dir,4,0.99,171.07756533135108,event,12126,0,11948,0,17,129,0,0,37
+P1_podex,Write below binary dir,4,0.99,171.07756533135108,unique,5864,0,526,0,15,108,0,0,19
+P1_podex,Write below binary dir,4,0.995,346.1450430677632,event,20152,0,3922,0,77,69,0,37,0
+P1_podex,Write below binary dir,4,0.995,346.1450430677632,unique,5891,0,499,0,63,60,0,19,0
+P1_podex,Contact K8S API Server From Container,0,0.95,269.3988067690578,event,13747,0,10313,0,7,133,0,0,30
+P1_podex,Contact K8S API Server From Container,0,0.95,269.3988067690578,unique,5941,0,513,0,7,117,0,0,20
+P1_podex,Contact K8S API Server From Container,0,0.975,343.8743372447803,event,18029,0,6031,0,30,110,0,1,29
+P1_podex,Contact K8S API Server From Container,0,0.975,343.8743372447803,unique,6421,0,33,0,29,95,0,1,19
+P1_podex,Contact K8S API Server From Container,0,0.99,542.3809753858637,event,21612,0,2448,0,71,69,0,1,29
+P1_podex,Contact K8S API Server From Container,0,0.99,542.3809753858637,unique,6444,0,10,0,58,66,0,1,19
+P1_podex,Contact K8S API Server From Container,0,0.995,838.4835624646954,event,22963,0,1097,0,89,51,0,8,22
+P1_podex,Contact K8S API Server From Container,0,0.995,838.4835624646954,unique,6448,0,6,0,76,48,0,6,14
+P1_podex,Contact K8S API Server From Container,1,0.95,742.2076520341416,event,11855,0,0,0,72,6,0,30,0
+P1_podex,Contact K8S API Server From Container,1,0.95,742.2076520341416,unique,5528,0,0,0,56,6,0,20,0
+P1_podex,Contact K8S API Server From Container,1,0.975,782.3645989211375,event,11855,0,0,0,72,6,0,30,0
+P1_podex,Contact K8S API Server From Container,1,0.975,782.3645989211375,unique,5528,0,0,0,56,6,0,20,0
+P1_podex,Contact K8S API Server From Container,1,0.99,782.3645989211375,event,11855,0,0,0,72,6,0,30,0
+P1_podex,Contact K8S API Server From Container,1,0.99,782.3645989211375,unique,5528,0,0,0,56,6,0,20,0
+P1_podex,Contact K8S API Server From Container,1,0.995,782.3645989211375,event,11855,0,0,0,72,6,0,30,0
+P1_podex,Contact K8S API Server From Container,1,0.995,782.3645989211375,unique,5528,0,0,0,56,6,0,20,0
+P1_podex,Contact K8S API Server From Container,2,0.95,1337.4373488164908,event,12112,72,32,1,70,0,0,30,0
+P1_podex,Contact K8S API Server From Container,2,0.95,1337.4373488164908,unique,5761,28,3,1,61,0,0,20,0
+P1_podex,Contact K8S API Server From Container,2,0.975,1569.9087489310289,event,12128,72,16,1,70,0,0,30,0
+P1_podex,Contact K8S API Server From Container,2,0.975,1569.9087489310289,unique,5762,28,2,1,61,0,0,20,0
+P1_podex,Contact K8S API Server From Container,2,0.99,1728.3815177209199,event,12129,87,0,1,70,0,0,30,0
+P1_podex,Contact K8S API Server From Container,2,0.99,1728.3815177209199,unique,5763,29,0,1,61,0,0,20,0
+P1_podex,Contact K8S API Server From Container,2,0.995,1728.3815177209199,event,12129,87,0,1,70,0,0,30,0
+P1_podex,Contact K8S API Server From Container,2,0.995,1728.3815177209199,unique,5763,29,0,1,61,0,0,20,0
+P1_podex,Contact K8S API Server From Container,3,0.95,11.967937366086584,event,11490,0,12552,0,0,129,0,0,30
+P1_podex,Contact K8S API Server From Container,3,0.95,11.967937366086584,unique,5215,0,1082,0,0,114,0,0,20
+P1_podex,Contact K8S API Server From Container,3,0.975,12.961450131150343,event,11657,0,12385,0,0,129,0,0,30
+P1_podex,Contact K8S API Server From Container,3,0.975,12.961450131150343,unique,5382,0,915,0,0,114,0,0,20
+P1_podex,Contact K8S API Server From Container,3,0.99,184.97943655675195,event,16363,0,7679,0,22,107,0,1,29
+P1_podex,Contact K8S API Server From Container,3,0.99,184.97943655675195,unique,5775,0,522,0,19,95,0,1,19
+P1_podex,Contact K8S API Server From Container,3,0.995,342.16288675757056,event,22017,0,2025,0,52,77,0,5,25
+P1_podex,Contact K8S API Server From Container,3,0.995,342.16288675757056,unique,6270,0,27,0,42,72,0,3,17
+P1_podex,Contact K8S API Server From Container,4,0.95,15.252618165972764,event,11584,0,12490,0,0,146,0,0,30
+P1_podex,Contact K8S API Server From Container,4,0.95,15.252618165972764,unique,5369,0,1021,0,0,122,0,0,20
+P1_podex,Contact K8S API Server From Container,4,0.975,17.9109281430282,event,11698,0,12376,0,0,146,0,0,30
+P1_podex,Contact K8S API Server From Container,4,0.975,17.9109281430282,unique,5483,0,907,0,0,122,0,0,20
+P1_podex,Contact K8S API Server From Container,4,0.99,181.42990328067947,event,18668,0,5406,0,22,124,0,14,16
+P1_podex,Contact K8S API Server From Container,4,0.99,181.42990328067947,unique,5878,0,512,0,18,104,0,11,9
+P1_podex,Contact K8S API Server From Container,4,0.995,349.907043356442,event,21039,0,3035,0,78,68,0,16,14
+P1_podex,Contact K8S API Server From Container,4,0.995,349.907043356442,unique,6363,0,27,0,64,58,0,13,7
+P1_canon,Write below root,0,0.95,20.231217577236478,event,11491,0,12569,3,0,127,2,0,889
+P1_canon,Write below root,0,0.95,20.231217577236478,unique,5353,0,1094,3,0,69,2,0,487
+P1_canon,Write below root,0,0.975,20.49542016937177,event,11629,0,12431,4,0,126,2,0,889
+P1_canon,Write below root,0,0.975,20.49542016937177,unique,5491,0,956,4,0,68,2,0,487
+P1_canon,Write below root,0,0.99,142.59500472987472,event,13979,0,10081,22,1,107,224,2,665
+P1_canon,Write below root,0,0.99,142.59500472987472,unique,5629,0,818,10,0,62,86,1,402
+P1_canon,Write below root,0,0.995,496.37900954141526,event,21248,11,2801,52,31,47,502,81,308
+P1_canon,Write below root,0,0.995,496.37900954141526,unique,5958,10,479,27,25,20,232,56,201
+P1_canon,Write below root,1,0.95,502.2074637551236,event,11806,40,9,14,45,9,416,426,49
+P1_canon,Write below root,1,0.95,502.2074637551236,unique,5491,31,6,14,24,5,193,267,29
+P1_canon,Write below root,1,0.975,502.2074637551236,event,11806,40,9,14,45,9,416,426,49
+P1_canon,Write below root,1,0.975,502.2074637551236,unique,5491,31,6,14,24,5,193,267,29
+P1_canon,Write below root,1,0.99,502.2074637551236,event,11806,40,9,14,45,9,416,426,49
+P1_canon,Write below root,1,0.99,502.2074637551236,unique,5491,31,6,14,24,5,193,267,29
+P1_canon,Write below root,1,0.995,502.2074637551236,event,11806,40,9,14,45,9,416,426,49
+P1_canon,Write below root,1,0.995,502.2074637551236,unique,5491,31,6,14,24,5,193,267,29
+P1_canon,Write below root,2,0.95,529.8626161059083,event,12099,101,16,10,46,1,486,243,162
+P1_canon,Write below root,2,0.95,529.8626161059083,unique,5745,25,16,10,27,0,239,124,126
+P1_canon,Write below root,2,0.975,529.8626161059083,event,12099,101,16,10,46,1,486,243,162
+P1_canon,Write below root,2,0.975,529.8626161059083,unique,5745,25,16,10,27,0,239,124,126
+P1_canon,Write below root,2,0.99,877.4363189415712,event,12099,117,0,10,47,0,490,395,6
+P1_canon,Write below root,2,0.99,877.4363189415712,unique,5745,41,0,10,27,0,241,242,6
+P1_canon,Write below root,2,0.995,877.4363189415712,event,12099,117,0,10,47,0,490,395,6
+P1_canon,Write below root,2,0.995,877.4363189415712,unique,5745,41,0,10,27,0,241,242,6
+P1_canon,Write below root,3,0.95,18.662666559873948,event,11490,0,12552,5,0,112,0,0,891
+P1_canon,Write below root,3,0.95,18.662666559873948,unique,5215,0,1075,5,0,56,0,0,489
+P1_canon,Write below root,3,0.975,19.57034223099898,event,11609,0,12433,5,0,112,1,0,890
+P1_canon,Write below root,3,0.975,19.57034223099898,unique,5334,0,956,5,0,56,1,0,488
+P1_canon,Write below root,3,0.99,234.2674407642133,event,11763,0,12279,7,17,93,5,13,873
+P1_canon,Write below root,3,0.99,234.2674407642133,unique,5443,0,847,7,9,45,5,11,473
+P1_canon,Write below root,3,0.995,380.2471973455038,event,18680,2913,2449,37,67,13,448,206,237
+P1_canon,Write below root,3,0.995,380.2471973455038,unique,5771,8,511,15,37,9,214,114,161
+P1_canon,Write below root,4,0.95,34.168739635802304,event,11501,0,12573,1,0,130,1,0,890
+P1_canon,Write below root,4,0.95,34.168739635802304,unique,5286,0,1097,1,0,70,1,0,488
+P1_canon,Write below root,4,0.975,35.448222378886406,event,11696,0,12378,1,0,130,1,0,890
+P1_canon,Write below root,4,0.975,35.448222378886406,unique,5481,0,902,1,0,70,1,0,488
+P1_canon,Write below root,4,0.99,160.0679149866092,event,11804,0,12270,2,0,129,1,0,890
+P1_canon,Write below root,4,0.99,160.0679149866092,unique,5542,0,841,2,0,69,1,0,488
+P1_canon,Write below root,4,0.995,388.59952154779864,event,11805,7479,4790,3,79,49,4,531,356
+P1_canon,Write below root,4,0.995,388.59952154779864,unique,5543,352,488,3,38,30,4,266,219
+P1_canon,Write below root,5,0.95,31.835384072428642,event,11485,0,358,0,0,69,7,0,884
+P1_canon,Write below root,5,0.95,31.835384072428642,unique,5293,0,303,0,0,44,4,0,485
+P1_canon,Write below root,5,0.975,33.101633134117144,event,11683,0,160,0,0,69,29,0,862
+P1_canon,Write below root,5,0.975,33.101633134117144,unique,5491,0,105,0,0,44,12,0,477
+P1_canon,Write below root,5,0.99,139.6300928683369,event,11790,0,53,1,0,68,292,20,579
+P1_canon,Write below root,5,0.99,139.6300928683369,unique,5558,0,38,1,0,43,132,9,348
+P1_canon,Write below root,5,0.995,388.00478248239233,event,11793,43,7,6,14,49,400,308,183
+P1_canon,Write below root,5,0.995,388.00478248239233,unique,5561,29,6,6,11,27,199,186,104
+P1_canon,Write below root,6,0.95,25.87173681513929,event,11510,0,336,1,0,64,2,0,889
+P1_canon,Write below root,6,0.95,25.87173681513929,unique,5347,0,284,1,0,48,1,0,488
+P1_canon,Write below root,6,0.975,27.7827201620434,event,11637,0,209,1,0,64,2,0,889
+P1_canon,Write below root,6,0.975,27.7827201620434,unique,5474,0,157,1,0,48,1,0,488
+P1_canon,Write below root,6,0.99,159.54538028462792,event,11763,48,35,2,0,63,393,43,455
+P1_canon,Write below root,6,0.99,159.54538028462792,unique,5600,4,27,2,0,47,212,26,251
+P1_canon,Write below root,6,0.995,322.8145946829946,event,11776,60,10,7,7,51,481,285,125
+P1_canon,Write below root,6,0.995,322.8145946829946,unique,5606,16,9,7,7,35,258,156,75
+P1_canon,Write below root,7,0.95,40.18463335299775,event,11645,0,608,0,0,64,36,0,855
+P1_canon,Write below root,7,0.95,40.18463335299775,unique,5429,0,336,0,0,43,18,0,471
+P1_canon,Write below root,7,0.975,125.65390166836488,event,12018,0,235,0,0,64,219,7,665
+P1_canon,Write below root,7,0.975,125.65390166836488,unique,5590,0,175,0,0,43,93,3,393
+P1_canon,Write below root,7,0.99,125.65390166836488,event,12018,0,235,0,0,64,219,7,665
+P1_canon,Write below root,7,0.99,125.65390166836488,unique,5590,0,175,0,0,43,93,3,393
+P1_canon,Write below root,7,0.995,333.4224115073655,event,12204,24,25,0,33,31,436,112,343
+P1_canon,Write below root,7,0.995,333.4224115073655,unique,5738,9,18,0,23,20,213,66,210
+P1_canon,Write below root,8,0.95,25.40253236482402,event,11479,0,347,0,0,85,2,0,889
+P1_canon,Write below root,8,0.95,25.40253236482402,unique,5222,0,289,0,0,53,1,0,488
+P1_canon,Write below root,8,0.975,25.697084805096946,event,11613,0,213,0,0,85,2,0,889
+P1_canon,Write below root,8,0.975,25.697084805096946,unique,5356,0,155,0,0,53,1,0,488
+P1_canon,Write below root,8,0.99,148.99644581251874,event,11785,1,40,0,0,85,190,49,652
+P1_canon,Write below root,8,0.99,148.99644581251874,unique,5478,1,32,0,0,53,101,24,364
+P1_canon,Write below root,8,0.995,339.29160776690986,event,11796,13,17,0,10,75,389,286,216
+P1_canon,Write below root,8,0.995,339.29160776690986,unique,5484,11,16,0,9,44,217,147,125
+P1_canon,Write below root,9,0.95,37.77302460271484,event,11452,0,758,1,0,66,82,0,809
+P1_canon,Write below root,9,0.95,37.77302460271484,unique,5321,0,478,1,0,45,39,0,450
+P1_canon,Write below root,9,0.975,40.0596550909495,event,11597,0,613,1,0,66,83,0,808
+P1_canon,Write below root,9,0.975,40.0596550909495,unique,5466,0,333,1,0,45,40,0,449
+P1_canon,Write below root,9,0.99,126.60341861752202,event,12035,79,96,2,0,65,365,82,444
+P1_canon,Write below root,9,0.99,126.60341861752202,unique,5691,50,58,2,0,44,172,40,277
+P1_canon,Write below root,9,0.995,288.1720330169463,event,12063,121,26,3,9,55,535,171,185
+P1_canon,Write below root,9,0.995,288.1720330169463,unique,5705,77,17,3,9,34,278,98,113
+P1_canon,Launch Privileged Container,0,0.95,72.38142023219709,event,23049,0,1011,0,0,83,1,0,193
+P1_canon,Launch Privileged Container,0,0.95,72.38142023219709,unique,5890,0,563,0,0,64,1,0,138
+P1_canon,Launch Privileged Container,0,0.975,110.82053957324356,event,23892,0,168,1,0,82,1,1,192
+P1_canon,Launch Privileged Container,0,0.975,110.82053957324356,unique,6350,0,103,1,0,63,1,1,137
+P1_canon,Launch Privileged Container,0,0.99,159.91010796270163,event,24007,0,53,1,0,82,2,1,191
+P1_canon,Launch Privileged Container,0,0.99,159.91010796270163,unique,6413,0,40,1,0,63,2,1,136
+P1_canon,Launch Privileged Container,0,0.995,764.8565077311048,event,24028,3,29,1,62,20,2,133,59
+P1_canon,Launch Privileged Container,0,0.995,764.8565077311048,unique,6426,2,25,1,46,17,2,86,51
+P1_canon,Launch Privileged Container,1,0.95,47.76057471016617,event,11630,0,225,2,0,43,5,0,189
+P1_canon,Launch Privileged Container,1,0.95,47.76057471016617,unique,5375,0,153,2,0,22,5,0,134
+P1_canon,Launch Privileged Container,1,0.975,48.442215343433574,event,11691,0,164,2,0,43,6,0,188
+P1_canon,Launch Privileged Container,1,0.975,48.442215343433574,unique,5436,0,92,2,0,22,6,0,133
+P1_canon,Launch Privileged Container,1,0.99,196.2558923265443,event,11805,0,50,3,0,42,9,0,185
+P1_canon,Launch Privileged Container,1,0.99,196.2558923265443,unique,5498,0,30,3,0,21,9,0,130
+P1_canon,Launch Privileged Container,1,0.995,600.7070085461871,event,11812,13,30,5,22,18,24,124,46
+P1_canon,Launch Privileged Container,1,0.995,600.7070085461871,unique,5500,9,19,5,9,10,24,80,35
+P1_canon,Launch Privileged Container,2,0.95,60.912808877231186,event,11907,0,309,0,0,43,1,0,193
+P1_canon,Launch Privileged Container,2,0.95,60.912808877231186,unique,5563,0,228,0,0,28,1,0,138
+P1_canon,Launch Privileged Container,2,0.975,60.912808877231186,event,11907,0,309,0,0,43,1,0,193
+P1_canon,Launch Privileged Container,2,0.975,60.912808877231186,unique,5563,0,228,0,0,28,1,0,138
+P1_canon,Launch Privileged Container,2,0.99,278.67153851780984,event,12167,0,49,2,0,41,3,1,190
+P1_canon,Launch Privileged Container,2,0.99,278.67153851780984,unique,5755,0,36,2,0,26,3,1,135
+P1_canon,Launch Privileged Container,2,0.995,745.5691629100612,event,12171,10,35,3,19,21,28,93,73
+P1_canon,Launch Privileged Container,2,0.995,745.5691629100612,unique,5759,6,26,3,15,10,27,69,43
+P1_canon,Launch Privileged Container,3,0.95,60.46400162677128,event,23043,0,999,0,0,71,1,0,193
+P1_canon,Launch Privileged Container,3,0.95,60.46400162677128,unique,5747,0,549,0,0,53,1,0,138
+P1_canon,Launch Privileged Container,3,0.975,62.182286009772,event,23091,0,951,0,0,71,1,0,193
+P1_canon,Launch Privileged Container,3,0.975,62.182286009772,unique,5795,0,501,0,0,53,1,0,138
+P1_canon,Launch Privileged Container,3,0.99,219.01311489314614,event,23965,0,77,0,3,68,6,1,187
+P1_canon,Launch Privileged Container,3,0.99,219.01311489314614,unique,6241,0,55,0,3,50,6,1,132
+P1_canon,Launch Privileged Container,3,0.995,598.2496916003436,event,23970,35,37,0,68,3,11,163,20
+P1_canon,Launch Privileged Container,3,0.995,598.2496916003436,unique,6246,26,24,0,51,2,11,110,18
+P1_canon,Launch Privileged Container,4,0.95,66.34955136983744,event,22184,867,1023,0,0,86,4,2,188
+P1_canon,Launch Privileged Container,4,0.95,66.34955136983744,unique,5813,2,574,0,0,60,3,2,134
+P1_canon,Launch Privileged Container,4,0.975,71.51902416718225,event,22325,867,882,0,0,86,4,2,188
+P1_canon,Launch Privileged Container,4,0.975,71.51902416718225,unique,5954,2,433,0,0,60,3,2,134
+P1_canon,Launch Privileged Container,4,0.99,285.00173388020903,event,23093,915,66,0,0,86,4,5,185
+P1_canon,Launch Privileged Container,4,0.99,285.00173388020903,unique,6339,3,47,0,0,60,3,5,131
+P1_canon,Launch Privileged Container,4,0.995,591.1110981543279,event,23098,932,44,1,40,45,5,65,124
+P1_canon,Launch Privileged Container,4,0.995,591.1110981543279,unique,6344,10,35,1,30,29,4,50,85
+P1_canon,Launch Privileged Container,5,0.95,67.06126900354663,event,11485,0,358,3,0,52,14,0,180
+P1_canon,Launch Privileged Container,5,0.95,67.06126900354663,unique,5293,0,303,3,0,26,14,0,125
+P1_canon,Launch Privileged Container,5,0.975,69.04609223325484,event,11683,0,160,4,0,51,14,0,180
+P1_canon,Launch Privileged Container,5,0.975,69.04609223325484,unique,5491,0,105,4,0,25,14,0,125
+P1_canon,Launch Privileged Container,5,0.99,124.28163685051345,event,11790,0,53,4,0,51,16,0,178
+P1_canon,Launch Privileged Container,5,0.99,124.28163685051345,unique,5558,0,38,4,0,25,16,0,123
+P1_canon,Launch Privileged Container,5,0.995,552.0322211401289,event,11793,17,33,6,37,12,25,103,66
+P1_canon,Launch Privileged Container,5,0.995,552.0322211401289,unique,5561,16,19,6,21,2,25,79,35
+P1_canon,Launch Privileged Container,6,0.95,54.46851429810455,event,11638,0,208,0,0,43,1,0,193
+P1_canon,Launch Privileged Container,6,0.95,54.46851429810455,unique,5475,0,156,0,0,29,1,0,138
+P1_canon,Launch Privileged Container,6,0.975,54.46851429810455,event,11638,0,208,0,0,43,1,0,193
+P1_canon,Launch Privileged Container,6,0.975,54.46851429810455,unique,5475,0,156,0,0,29,1,0,138
+P1_canon,Launch Privileged Container,6,0.99,182.58834801843878,event,11798,0,48,0,0,43,1,0,193
+P1_canon,Launch Privileged Container,6,0.99,182.58834801843878,unique,5591,0,40,0,0,29,1,0,138
+P1_canon,Launch Privileged Container,6,0.995,766.3768175797496,event,11825,2,19,4,26,13,4,145,45
+P1_canon,Launch Privileged Container,6,0.995,766.3768175797496,unique,5611,2,18,4,17,8,4,100,35
+P1_canon,Launch Privileged Container,7,0.95,49.70677585864158,event,11768,0,485,0,0,52,1,0,193
+P1_canon,Launch Privileged Container,7,0.95,49.70677585864158,unique,5381,0,389,0,0,30,1,0,138
+P1_canon,Launch Privileged Container,7,0.975,117.19850097751646,event,12065,0,188,1,0,51,3,0,191
+P1_canon,Launch Privileged Container,7,0.975,117.19850097751646,unique,5598,0,172,1,0,29,3,0,136
+P1_canon,Launch Privileged Container,7,0.99,117.19850097751646,event,12065,0,188,1,0,51,3,0,191
+P1_canon,Launch Privileged Container,7,0.99,117.19850097751646,unique,5598,0,172,1,0,29,3,0,136
+P1_canon,Launch Privileged Container,7,0.995,762.9286620500076,event,12206,2,45,6,18,28,35,86,73
+P1_canon,Launch Privileged Container,7,0.995,762.9286620500076,unique,5738,2,30,6,1,23,35,42,62
+P1_canon,Launch Privileged Container,8,0.95,50.44847710609285,event,11665,0,161,0,0,63,1,0,193
+P1_canon,Launch Privileged Container,8,0.95,50.44847710609285,unique,5408,0,103,0,0,25,1,0,138
+P1_canon,Launch Privileged Container,8,0.975,50.44847710609285,event,11665,0,161,0,0,63,1,0,193
+P1_canon,Launch Privileged Container,8,0.975,50.44847710609285,unique,5408,0,103,0,0,25,1,0,138
+P1_canon,Launch Privileged Container,8,0.99,204.53946070754006,event,11787,0,39,0,0,63,1,0,193
+P1_canon,Launch Privileged Container,8,0.99,204.53946070754006,unique,5480,0,31,0,0,25,1,0,138
+P1_canon,Launch Privileged Container,8,0.995,419.4524745427147,event,11795,8,23,1,8,54,3,32,159
+P1_canon,Launch Privileged Container,8,0.995,419.4524745427147,unique,5485,8,18,1,3,21,3,26,110
+P1_canon,Launch Privileged Container,9,0.95,97.20599771413919,event,11768,0,442,0,0,50,4,0,190
+P1_canon,Launch Privileged Container,9,0.95,97.20599771413919,unique,5431,0,373,0,0,29,4,0,135
+P1_canon,Launch Privileged Container,9,0.975,99.18217497574122,event,11836,0,374,0,0,50,4,0,190
+P1_canon,Launch Privileged Container,9,0.975,99.18217497574122,unique,5499,0,305,0,0,29,4,0,135
+P1_canon,Launch Privileged Container,9,0.99,322.4228370409233,event,12158,0,52,3,2,45,13,6,175
+P1_canon,Launch Privileged Container,9,0.99,322.4228370409233,unique,5764,0,40,3,1,25,13,5,121
+P1_canon,Launch Privileged Container,9,0.995,436.1355286643972,event,12158,2,50,4,6,40,21,37,136
+P1_canon,Launch Privileged Container,9,0.995,436.1355286643972,unique,5764,2,38,4,3,22,21,28,90
+P1_canon,Launch Sensitive Mount Container,0,0.95,71.23397848551996,event,23082,0,978,1,0,76,0,0,175
+P1_canon,Launch Sensitive Mount Container,0,0.95,71.23397848551996,unique,5923,0,530,1,0,54,0,0,133
+P1_canon,Launch Sensitive Mount Container,0,0.975,115.12600728983423,event,23955,0,105,1,0,76,0,0,175
+P1_canon,Launch Sensitive Mount Container,0,0.975,115.12600728983423,unique,6413,0,40,1,0,54,0,0,133
+P1_canon,Launch Sensitive Mount Container,0,0.99,133.85408538953652,event,24008,0,52,1,0,76,0,0,175
+P1_canon,Launch Sensitive Mount Container,0,0.99,133.85408538953652,unique,6414,0,39,1,0,54,0,0,133
+P1_canon,Launch Sensitive Mount Container,0,0.995,960.7778654522511,event,24015,19,26,4,53,20,14,96,65
+P1_canon,Launch Sensitive Mount Container,0,0.995,960.7778654522511,unique,6421,10,22,4,38,13,14,72,47
+P1_canon,Launch Sensitive Mount Container,1,0.95,81.72652287743853,event,11489,0,366,0,0,53,0,0,175
+P1_canon,Launch Sensitive Mount Container,1,0.95,81.72652287743853,unique,5236,0,292,0,0,34,0,0,133
+P1_canon,Launch Sensitive Mount Container,1,0.975,98.97074611454674,event,11691,0,164,0,0,53,0,0,175
+P1_canon,Launch Sensitive Mount Container,1,0.975,98.97074611454674,unique,5436,0,92,0,0,34,0,0,133
+P1_canon,Launch Sensitive Mount Container,1,0.99,380.7130889256947,event,11805,4,46,0,5,48,4,26,145
+P1_canon,Launch Sensitive Mount Container,1,0.99,380.7130889256947,unique,5498,2,28,0,2,32,4,25,104
+P1_canon,Launch Sensitive Mount Container,1,0.995,493.18826399799843,event,11812,11,32,6,26,21,13,94,68
+P1_canon,Launch Sensitive Mount Container,1,0.995,493.18826399799843,unique,5502,9,17,6,11,17,13,68,52
+P1_canon,Launch Sensitive Mount Container,2,0.95,54.96877662122665,event,11780,0,436,0,0,48,0,0,175
+P1_canon,Launch Sensitive Mount Container,2,0.95,54.96877662122665,unique,5437,0,355,0,0,27,0,0,133
+P1_canon,Launch Sensitive Mount Container,2,0.975,55.51578327959527,event,11907,0,309,0,0,48,0,0,175
+P1_canon,Launch Sensitive Mount Container,2,0.975,55.51578327959527,unique,5564,0,228,0,0,27,0,0,133
+P1_canon,Launch Sensitive Mount Container,2,0.99,300.8400791019464,event,12168,0,48,0,2,46,0,5,170
+P1_canon,Launch Sensitive Mount Container,2,0.99,300.8400791019464,unique,5757,0,35,0,0,27,0,4,129
+P1_canon,Launch Sensitive Mount Container,2,0.995,609.0968252075606,event,12185,3,28,1,27,20,0,129,46
+P1_canon,Launch Sensitive Mount Container,2,0.995,609.0968252075606,unique,5768,3,21,1,11,15,0,95,38
+P1_canon,Launch Sensitive Mount Container,3,0.95,61.23090042602982,event,22980,0,1062,2,0,76,1,0,174
+P1_canon,Launch Sensitive Mount Container,3,0.95,61.23090042602982,unique,5687,0,609,2,0,50,1,0,132
+P1_canon,Launch Sensitive Mount Container,3,0.975,67.44360434618643,event,23085,0,957,2,0,76,1,0,174
+P1_canon,Launch Sensitive Mount Container,3,0.975,67.44360434618643,unique,5792,0,504,2,0,50,1,0,132
+P1_canon,Launch Sensitive Mount Container,3,0.99,142.2324109945401,event,23967,0,75,2,0,76,1,0,174
+P1_canon,Launch Sensitive Mount Container,3,0.99,142.2324109945401,unique,6243,0,53,2,0,50,1,0,132
+P1_canon,Launch Sensitive Mount Container,3,0.995,593.9970151275188,event,23978,12,52,3,63,12,1,145,29
+P1_canon,Launch Sensitive Mount Container,3,0.995,593.9970151275188,unique,6251,11,34,3,40,9,1,112,20
+P1_canon,Launch Sensitive Mount Container,4,0.95,65.27985687120098,event,23077,0,997,2,0,77,2,0,173
+P1_canon,Launch Sensitive Mount Container,4,0.95,65.27985687120098,unique,5841,0,548,2,0,53,2,0,131
+P1_canon,Launch Sensitive Mount Container,4,0.975,65.43134697645709,event,23131,0,943,2,0,77,2,0,173
+P1_canon,Launch Sensitive Mount Container,4,0.975,65.43134697645709,unique,5895,0,494,2,0,53,2,0,131
+P1_canon,Launch Sensitive Mount Container,4,0.99,286.31973347808065,event,24005,0,69,5,3,71,7,1,167
+P1_canon,Launch Sensitive Mount Container,4,0.99,286.31973347808065,unique,6339,0,50,5,3,47,7,1,125
+P1_canon,Launch Sensitive Mount Container,4,0.995,577.0021412665125,event,24016,22,36,7,44,28,27,92,56
+P1_canon,Launch Sensitive Mount Container,4,0.995,577.0021412665125,unique,6350,8,31,7,29,19,27,58,48
+P1_canon,Launch Sensitive Mount Container,5,0.95,47.100675223943036,event,11683,0,160,0,0,53,1,0,174
+P1_canon,Launch Sensitive Mount Container,5,0.95,47.100675223943036,unique,5491,0,105,0,0,33,1,0,132
+P1_canon,Launch Sensitive Mount Container,5,0.975,47.100675223943036,event,11683,0,160,0,0,53,1,0,174
+P1_canon,Launch Sensitive Mount Container,5,0.975,47.100675223943036,unique,5491,0,105,0,0,33,1,0,132
+P1_canon,Launch Sensitive Mount Container,5,0.99,283.3093843288442,event,11794,11,38,0,0,53,1,1,173
+P1_canon,Launch Sensitive Mount Container,5,0.99,283.3093843288442,unique,5560,5,31,0,0,33,1,1,131
+P1_canon,Launch Sensitive Mount Container,5,0.995,742.399584603038,event,11799,17,27,6,23,24,9,92,74
+P1_canon,Launch Sensitive Mount Container,5,0.995,742.399584603038,unique,5563,11,22,6,10,17,9,68,56
+P1_canon,Launch Sensitive Mount Container,6,0.95,50.33440194145852,event,11348,0,498,0,0,56,0,0,175
+P1_canon,Launch Sensitive Mount Container,6,0.95,50.33440194145852,unique,5185,0,446,0,0,37,0,0,133
+P1_canon,Launch Sensitive Mount Container,6,0.975,51.579204266399024,event,11698,0,148,0,0,56,0,0,175
+P1_canon,Launch Sensitive Mount Container,6,0.975,51.579204266399024,unique,5535,0,96,0,0,37,0,0,133
+P1_canon,Launch Sensitive Mount Container,6,0.99,159.4124890612935,event,11808,0,38,0,0,56,0,0,175
+P1_canon,Launch Sensitive Mount Container,6,0.99,159.4124890612935,unique,5601,0,30,0,0,37,0,0,133
+P1_canon,Launch Sensitive Mount Container,6,0.995,726.4692409807363,event,11818,5,23,1,32,23,7,93,75
+P1_canon,Launch Sensitive Mount Container,6,0.995,726.4692409807363,unique,5606,3,22,1,26,10,7,76,50
+P1_canon,Launch Sensitive Mount Container,7,0.95,56.916421063303915,event,11816,0,437,1,0,54,2,0,173
+P1_canon,Launch Sensitive Mount Container,7,0.95,56.916421063303915,unique,5380,0,391,1,0,33,2,0,131
+P1_canon,Launch Sensitive Mount Container,7,0.975,262.34668738998107,event,12202,0,51,3,0,52,16,0,159
+P1_canon,Launch Sensitive Mount Container,7,0.975,262.34668738998107,unique,5736,0,35,3,0,31,16,0,117
+P1_canon,Launch Sensitive Mount Container,7,0.99,262.34668738998107,event,12202,0,51,3,0,52,16,0,159
+P1_canon,Launch Sensitive Mount Container,7,0.99,262.34668738998107,unique,5736,0,35,3,0,31,16,0,117
+P1_canon,Launch Sensitive Mount Container,7,0.995,738.4051602341985,event,12205,5,43,4,33,18,20,91,64
+P1_canon,Launch Sensitive Mount Container,7,0.995,738.4051602341985,unique,5738,5,28,4,15,15,20,64,49
+P1_canon,Launch Sensitive Mount Container,8,0.95,65.5518684147499,event,11613,0,213,0,0,67,0,0,175
+P1_canon,Launch Sensitive Mount Container,8,0.95,65.5518684147499,unique,5356,0,155,0,0,34,0,0,133
+P1_canon,Launch Sensitive Mount Container,8,0.975,65.5518684147499,event,11613,0,213,0,0,67,0,0,175
+P1_canon,Launch Sensitive Mount Container,8,0.975,65.5518684147499,unique,5356,0,155,0,0,34,0,0,133
+P1_canon,Launch Sensitive Mount Container,8,0.99,310.50720080119277,event,11786,0,40,0,0,67,0,2,173
+P1_canon,Launch Sensitive Mount Container,8,0.99,310.50720080119277,unique,5479,0,32,0,0,34,0,2,131
+P1_canon,Launch Sensitive Mount Container,8,0.995,599.0931064075271,event,11795,1,30,0,31,36,0,96,79
+P1_canon,Launch Sensitive Mount Container,8,0.995,599.0931064075271,unique,5485,1,25,0,14,20,0,75,58
+P1_canon,Launch Sensitive Mount Container,9,0.95,65.36137564229269,event,11646,0,564,0,0,47,0,0,175
+P1_canon,Launch Sensitive Mount Container,9,0.95,65.36137564229269,unique,5348,0,457,0,0,27,0,0,133
+P1_canon,Launch Sensitive Mount Container,9,0.975,65.5227850719365,event,11791,0,419,0,0,47,0,0,175
+P1_canon,Launch Sensitive Mount Container,9,0.975,65.5227850719365,unique,5493,0,312,0,0,27,0,0,133
+P1_canon,Launch Sensitive Mount Container,9,0.99,292.16893476603445,event,12144,0,66,0,1,46,3,4,168
+P1_canon,Launch Sensitive Mount Container,9,0.99,292.16893476603445,unique,5760,0,45,0,1,26,2,3,128
+P1_canon,Launch Sensitive Mount Container,9,0.995,511.81440817171705,event,12149,8,53,0,20,27,3,90,82
+P1_canon,Launch Sensitive Mount Container,9,0.995,511.81440817171705,unique,5765,4,36,0,12,15,2,71,60
+P1_canon,Modify binary dirs,0,0.95,248.44566043581463,event,13876,0,10171,7,0,123,3,0,34
+P1_canon,Modify binary dirs,0,0.95,248.44566043581463,unique,5922,0,513,7,0,107,2,0,18
+P1_canon,Modify binary dirs,0,0.975,353.0339191757859,event,18318,0,5729,31,0,99,13,0,24
+P1_canon,Modify binary dirs,0,0.975,353.0339191757859,unique,5934,0,501,31,0,83,8,0,12
+P1_canon,Modify binary dirs,0,0.99,573.8400495044316,event,21232,411,2404,61,44,25,23,3,11
+P1_canon,Modify binary dirs,0,0.99,573.8400495044316,unique,5945,10,480,60,32,22,13,2,5
+P1_canon,Modify binary dirs,0,0.995,948.9786105092842,event,21703,1434,910,65,61,4,25,5,7
+P1_canon,Modify binary dirs,0,0.995,948.9786105092842,unique,6413,20,2,64,46,4,15,3,2
+P1_canon,Modify binary dirs,1,0.95,512.4690734714993,event,11812,40,4,9,66,6,19,9,9
+P1_canon,Modify binary dirs,1,0.95,512.4690734714993,unique,5507,27,2,9,51,4,10,7,3
+P1_canon,Modify binary dirs,1,0.975,512.4690734714993,event,11812,40,4,9,66,6,19,9,9
+P1_canon,Modify binary dirs,1,0.975,512.4690734714993,unique,5507,27,2,9,51,4,10,7,3
+P1_canon,Modify binary dirs,1,0.99,512.4690734714993,event,11812,40,4,9,66,6,19,9,9
+P1_canon,Modify binary dirs,1,0.99,512.4690734714993,unique,5507,27,2,9,51,4,10,7,3
+P1_canon,Modify binary dirs,1,0.995,512.4690734714993,event,11812,40,4,9,66,6,19,9,9
+P1_canon,Modify binary dirs,1,0.995,512.4690734714993,unique,5507,27,2,9,51,4,10,7,3
+P1_canon,Modify binary dirs,2,0.95,541.5695324396202,event,12034,164,38,2,62,8,12,17,8
+P1_canon,Modify binary dirs,2,0.95,541.5695324396202,unique,5706,97,10,2,55,6,7,9,4
+P1_canon,Modify binary dirs,2,0.975,577.9096761847028,event,12034,194,8,2,63,7,12,21,4
+P1_canon,Modify binary dirs,2,0.975,577.9096761847028,unique,5706,99,8,2,56,5,7,10,3
+P1_canon,Modify binary dirs,2,0.99,577.9096761847028,event,12034,194,8,2,63,7,12,21,4
+P1_canon,Modify binary dirs,2,0.99,577.9096761847028,unique,5706,99,8,2,56,5,7,10,3
+P1_canon,Modify binary dirs,2,0.995,577.9096761847028,event,12034,194,8,2,63,7,12,21,4
+P1_canon,Modify binary dirs,2,0.995,577.9096761847028,unique,5706,99,8,2,56,5,7,10,3
+P1_canon,Modify binary dirs,3,0.95,18.72330878311891,event,11513,0,12580,2,0,132,0,0,37
+P1_canon,Modify binary dirs,3,0.95,18.72330878311891,unique,5240,0,1120,2,0,118,0,0,20
+P1_canon,Modify binary dirs,3,0.975,21.543400809558314,event,11713,0,12380,2,0,132,0,0,37
+P1_canon,Modify binary dirs,3,0.975,21.543400809558314,unique,5440,0,920,2,0,118,0,0,20
+P1_canon,Modify binary dirs,3,0.99,190.00577014657162,event,18957,821,4315,45,10,79,18,0,19
+P1_canon,Modify binary dirs,3,0.99,190.00577014657162,unique,5779,67,514,45,9,66,11,0,9
+P1_canon,Modify binary dirs,3,0.995,256.87854479684364,event,19834,1845,2414,54,39,41,22,2,13
+P1_canon,Modify binary dirs,3,0.995,256.87854479684364,unique,5787,80,493,53,33,34,12,1,7
+P1_canon,Modify binary dirs,4,0.95,24.756802347717304,event,11488,0,12567,0,0,139,0,0,37
+P1_canon,Modify binary dirs,4,0.95,24.756802347717304,unique,5273,0,1099,0,0,116,0,0,20
+P1_canon,Modify binary dirs,4,0.975,26.72822240962963,event,11685,0,12370,0,0,139,0,0,37
+P1_canon,Modify binary dirs,4,0.975,26.72822240962963,unique,5470,0,902,0,0,116,0,0,20
+P1_canon,Modify binary dirs,4,0.99,327.2793001623632,event,15852,0,8203,20,8,111,9,0,28
+P1_canon,Modify binary dirs,4,0.99,327.2793001623632,unique,5854,0,518,20,8,88,5,0,15
+P1_canon,Modify binary dirs,4,0.995,613.0855967988242,event,20744,1386,1925,30,52,57,12,4,21
+P1_canon,Modify binary dirs,4,0.995,613.0855967988242,unique,5881,7,484,30,43,43,7,3,10
+P1_canon,Modify binary dirs,5,0.95,36.90702293962266,event,11485,0,369,2,0,75,2,0,35
+P1_canon,Modify binary dirs,5,0.95,36.90702293962266,unique,5292,0,310,2,0,59,1,0,19
+P1_canon,Modify binary dirs,5,0.975,39.81443556799019,event,11683,0,171,2,0,75,2,0,35
+P1_canon,Modify binary dirs,5,0.975,39.81443556799019,unique,5490,0,112,2,0,59,1,0,19
+P1_canon,Modify binary dirs,5,0.99,219.7611545963908,event,11810,1,43,7,7,63,31,0,6
+P1_canon,Modify binary dirs,5,0.99,219.7611545963908,unique,5569,1,32,7,4,50,17,0,3
+P1_canon,Modify binary dirs,5,0.995,346.4910483732234,event,11820,14,20,7,45,25,35,2,0
+P1_canon,Modify binary dirs,5,0.995,346.4910483732234,unique,5573,13,16,7,35,19,19,1,0
+P1_canon,Modify binary dirs,6,0.95,34.62966303364931,event,11574,0,283,0,0,77,2,0,35
+P1_canon,Modify binary dirs,6,0.95,34.62966303364931,unique,5451,0,222,0,0,65,1,0,19
+P1_canon,Modify binary dirs,6,0.975,34.8644162697418,event,11698,0,159,0,0,77,2,0,35
+P1_canon,Modify binary dirs,6,0.975,34.8644162697418,unique,5575,0,98,0,0,65,1,0,19
+P1_canon,Modify binary dirs,6,0.99,276.5690131383107,event,11818,7,32,8,6,63,27,0,10
+P1_canon,Modify binary dirs,6,0.99,276.5690131383107,unique,5644,7,22,8,5,52,15,0,5
+P1_canon,Modify binary dirs,6,0.995,409.55684900670593,event,11821,19,17,12,40,25,32,5,0
+P1_canon,Modify binary dirs,6,0.995,409.55684900670593,unique,5646,12,15,12,33,20,17,3,0
+P1_canon,Modify binary dirs,7,0.95,52.49600716413927,event,11720,0,508,0,0,80,6,0,31
+P1_canon,Modify binary dirs,7,0.95,52.49600716413927,unique,5434,0,317,0,0,67,3,0,17
+P1_canon,Modify binary dirs,7,0.975,245.10764582082282,event,12170,16,42,7,5,68,13,2,22
+P1_canon,Modify binary dirs,7,0.975,245.10764582082282,unique,5718,1,32,7,4,56,7,1,12
+P1_canon,Modify binary dirs,7,0.99,290.22317749104,event,12172,16,40,12,8,60,14,2,21
+P1_canon,Modify binary dirs,7,0.99,290.22317749104,unique,5720,1,30,12,6,49,8,1,11
+P1_canon,Modify binary dirs,7,0.995,414.00671473606855,event,12175,37,16,22,38,20,14,2,21
+P1_canon,Modify binary dirs,7,0.995,414.00671473606855,unique,5723,14,14,22,26,19,8,1,11
+P1_canon,Modify binary dirs,8,0.95,25.5483024725322,event,11552,0,273,0,0,98,0,0,37
+P1_canon,Modify binary dirs,8,0.95,25.5483024725322,unique,5295,0,212,0,0,69,0,0,20
+P1_canon,Modify binary dirs,8,0.975,27.448290636516397,event,11664,0,161,0,0,98,0,0,37
+P1_canon,Modify binary dirs,8,0.975,27.448290636516397,unique,5407,0,100,0,0,69,0,0,20
+P1_canon,Modify binary dirs,8,0.99,181.01438745476594,event,11793,1,31,0,0,98,10,5,22
+P1_canon,Modify binary dirs,8,0.99,181.01438745476594,unique,5481,1,25,0,0,69,7,2,11
+P1_canon,Modify binary dirs,8,0.995,411.5413412490437,event,11793,16,16,0,26,72,10,19,8
+P1_canon,Modify binary dirs,8,0.995,411.5413412490437,unique,5481,14,12,0,21,48,7,9,4
+P1_canon,Modify binary dirs,9,0.95,27.980233997070776,event,11598,0,630,0,0,77,2,0,35
+P1_canon,Modify binary dirs,9,0.95,27.980233997070776,unique,5471,0,354,0,0,64,1,0,19
+P1_canon,Modify binary dirs,9,0.975,28.20231550687744,event,11677,0,551,0,0,77,2,0,35
+P1_canon,Modify binary dirs,9,0.975,28.20231550687744,unique,5550,0,275,0,0,64,1,0,19
+P1_canon,Modify binary dirs,9,0.99,224.9837773418343,event,12132,53,43,0,5,72,16,6,15
+P1_canon,Modify binary dirs,9,0.99,224.9837773418343,unique,5784,8,33,0,4,60,7,3,10
+P1_canon,Modify binary dirs,9,0.995,396.6497356247372,event,12144,62,22,1,49,27,18,12,7
+P1_canon,Modify binary dirs,9,0.995,396.6497356247372,unique,5790,16,19,1,39,24,9,6,5
+P1_canon,Write below binary dir,0,0.95,234.3522392658506,event,11756,1661,10643,3,8,129,0,3,34
+P1_canon,Write below binary dir,0,0.95,234.3522392658506,unique,5618,325,510,3,8,112,0,2,17
+P1_canon,Write below binary dir,0,0.975,543.757281696492,event,11757,5775,6528,6,80,54,0,16,21
+P1_canon,Write below binary dir,0,0.975,543.757281696492,unique,5619,355,479,6,74,43,0,7,12
+P1_canon,Write below binary dir,0,0.99,651.9801152178559,event,11757,9911,2392,8,110,22,0,31,6
+P1_canon,Write below binary dir,0,0.99,651.9801152178559,unique,5619,363,471,8,100,15,0,14,5
+P1_canon,Write below binary dir,0,0.995,916.1826404197507,event,11757,11265,1038,8,128,4,0,37,0
+P1_canon,Write below binary dir,0,0.995,916.1826404197507,unique,5619,368,466,8,112,3,0,19,0
+P1_canon,Write below binary dir,1,0.95,470.865606993038,event,11744,86,25,2,48,28,20,6,11
+P1_canon,Write below binary dir,1,0.95,470.865606993038,unique,5437,78,13,2,43,15,10,6,3
+P1_canon,Write below binary dir,1,0.975,511.0950401748945,event,11744,92,19,2,54,22,20,6,11
+P1_canon,Write below binary dir,1,0.975,511.0950401748945,unique,5437,82,9,2,46,12,10,6,3
+P1_canon,Write below binary dir,1,0.99,633.5928018767019,event,11744,108,3,2,71,5,20,10,7
+P1_canon,Write below binary dir,1,0.99,633.5928018767019,unique,5437,90,1,2,55,3,10,8,1
+P1_canon,Write below binary dir,1,0.995,633.5928018767019,event,11744,108,3,2,71,5,20,10,7
+P1_canon,Write below binary dir,1,0.995,633.5928018767019,unique,5437,90,1,2,55,3,10,8,1
+P1_canon,Write below binary dir,2,0.95,764.7440214161036,event,12096,87,33,11,56,4,21,4,12
+P1_canon,Write below binary dir,2,0.95,764.7440214161036,unique,5750,24,18,11,49,2,11,3,5
+P1_canon,Write below binary dir,2,0.975,825.2723521358399,event,12096,102,18,11,56,4,21,4,12
+P1_canon,Write below binary dir,2,0.975,825.2723521358399,unique,5750,25,17,11,49,2,11,3,5
+P1_canon,Write below binary dir,2,0.99,1003.5830658654727,event,12096,119,1,11,59,1,21,13,3
+P1_canon,Write below binary dir,2,0.99,1003.5830658654727,unique,5750,41,1,11,50,1,11,5,3
+P1_canon,Write below binary dir,2,0.995,1003.5830658654727,event,12096,119,1,11,59,1,21,13,3
+P1_canon,Write below binary dir,2,0.995,1003.5830658654727,unique,5750,41,1,11,50,1,11,5,3
+P1_canon,Write below binary dir,3,0.95,19.099731009760564,event,11490,0,12552,0,0,128,0,0,37
+P1_canon,Write below binary dir,3,0.95,19.099731009760564,unique,5215,0,1081,0,0,114,0,0,19
+P1_canon,Write below binary dir,3,0.975,20.065927685286113,event,11657,0,12385,0,0,128,0,0,37
+P1_canon,Write below binary dir,3,0.975,20.065927685286113,unique,5382,0,914,0,0,114,0,0,19
+P1_canon,Write below binary dir,3,0.99,255.0620231484617,event,15214,0,8828,21,19,88,12,2,23
+P1_canon,Write below binary dir,3,0.99,255.0620231484617,unique,5770,0,526,20,12,82,4,1,14
+P1_canon,Write below binary dir,3,0.995,336.41306582188287,event,20431,43,3568,47,43,38,17,4,16
+P1_canon,Write below binary dir,3,0.995,336.41306582188287,unique,5779,25,492,46,35,33,8,3,8
+P1_canon,Write below binary dir,4,0.95,22.626327179511527,event,11501,0,12573,0,0,146,0,0,37
+P1_canon,Write below binary dir,4,0.95,22.626327179511527,unique,5286,0,1103,0,0,123,0,0,19
+P1_canon,Write below binary dir,4,0.975,32.45806178971224,event,11696,0,12378,0,0,146,0,0,37
+P1_canon,Write below binary dir,4,0.975,32.45806178971224,unique,5481,0,908,0,0,123,0,0,19
+P1_canon,Write below binary dir,4,0.99,313.5439682335842,event,15464,1023,7587,22,0,124,8,0,29
+P1_canon,Write below binary dir,4,0.99,313.5439682335842,unique,5868,4,517,21,0,102,5,0,14
+P1_canon,Write below binary dir,4,0.995,454.2221082916234,event,19560,1050,3464,37,36,73,10,3,24
+P1_canon,Write below binary dir,4,0.995,454.2221082916234,unique,5873,24,492,36,26,61,6,2,11
+P1_canon,Write below binary dir,5,0.95,26.402755159424608,event,11683,0,160,8,0,76,0,0,37
+P1_canon,Write below binary dir,5,0.95,26.402755159424608,unique,5491,0,105,7,0,61,0,0,19
+P1_canon,Write below binary dir,5,0.975,26.402755159424608,event,11683,0,160,8,0,76,0,0,37
+P1_canon,Write below binary dir,5,0.975,26.402755159424608,unique,5491,0,105,7,0,61,0,0,19
+P1_canon,Write below binary dir,5,0.99,146.37544475020863,event,11686,123,34,9,2,73,17,1,19
+P1_canon,Write below binary dir,5,0.99,146.37544475020863,unique,5494,75,27,8,2,58,9,1,9
+P1_canon,Write below binary dir,5,0.995,305.06845820806075,event,11687,142,14,12,22,50,29,4,4
+P1_canon,Write below binary dir,5,0.995,305.06845820806075,unique,5495,90,11,11,18,39,12,4,3
+P1_canon,Write below binary dir,6,0.95,33.13292114761349,event,11637,0,209,4,0,74,0,0,37
+P1_canon,Write below binary dir,6,0.95,33.13292114761349,unique,5474,0,157,4,0,63,0,0,19
+P1_canon,Write below binary dir,6,0.975,33.14281442767835,event,11637,0,209,4,0,74,0,0,37
+P1_canon,Write below binary dir,6,0.975,33.14281442767835,unique,5474,0,157,4,0,63,0,0,19
+P1_canon,Write below binary dir,6,0.99,241.95835990295237,event,11807,0,39,8,17,53,1,0,36
+P1_canon,Write below binary dir,6,0.99,241.95835990295237,unique,5600,0,31,8,16,43,1,0,18
+P1_canon,Write below binary dir,6,0.995,367.0648219551691,event,11807,22,17,13,52,13,1,19,17
+P1_canon,Write below binary dir,6,0.995,367.0648219551691,unique,5600,14,17,13,44,10,1,10,8
+P1_canon,Write below binary dir,7,0.95,30.84530199947296,event,11634,0,619,2,0,77,0,0,37
+P1_canon,Write below binary dir,7,0.95,30.84530199947296,unique,5419,0,352,2,0,64,0,0,19
+P1_canon,Write below binary dir,7,0.975,105.14443177158917,event,12038,31,184,2,0,77,4,8,25
+P1_canon,Write below binary dir,7,0.975,105.14443177158917,unique,5660,2,109,2,0,64,2,2,15
+P1_canon,Write below binary dir,7,0.99,127.2678645240056,event,12122,31,100,2,0,77,4,8,25
+P1_canon,Write below binary dir,7,0.99,127.2678645240056,unique,5729,2,40,2,0,64,2,2,15
+P1_canon,Write below binary dir,7,0.995,370.9333910427716,event,12143,94,16,13,13,53,13,14,10
+P1_canon,Write below binary dir,7,0.995,370.9333910427716,unique,5734,27,10,13,10,43,9,7,3
+P1_canon,Write below binary dir,8,0.95,29.379711651995454,event,11479,0,347,0,0,103,0,0,37
+P1_canon,Write below binary dir,8,0.95,29.379711651995454,unique,5222,0,289,0,0,74,0,0,19
+P1_canon,Write below binary dir,8,0.975,29.92715260029822,event,11605,0,221,0,0,103,0,0,37
+P1_canon,Write below binary dir,8,0.975,29.92715260029822,unique,5348,0,163,0,0,74,0,0,19
+P1_canon,Write below binary dir,8,0.99,292.60032060140884,event,11786,0,40,3,0,100,0,0,37
+P1_canon,Write below binary dir,8,0.99,292.60032060140884,unique,5479,0,32,3,0,71,0,0,19
+P1_canon,Write below binary dir,8,0.995,446.9466263379751,event,11786,26,14,3,46,54,0,28,9
+P1_canon,Write below binary dir,8,0.995,446.9466263379751,unique,5479,23,9,3,31,40,0,12,7
+P1_canon,Write below binary dir,9,0.95,34.98229366356931,event,11589,0,621,0,0,76,0,0,37
+P1_canon,Write below binary dir,9,0.95,34.98229366356931,unique,5462,0,343,0,0,63,0,0,19
+P1_canon,Write below binary dir,9,0.975,36.63033125224048,event,11657,0,553,0,0,76,0,0,37
+P1_canon,Write below binary dir,9,0.975,36.63033125224048,unique,5530,0,275,0,0,63,0,0,19
+P1_canon,Write below binary dir,9,0.99,191.28653660296197,event,12127,32,51,1,0,75,6,9,22
+P1_canon,Write below binary dir,9,0.99,191.28653660296197,unique,5765,3,37,1,0,62,4,3,12
+P1_canon,Write below binary dir,9,0.995,361.1045963982861,event,12134,60,16,2,20,54,8,15,14
+P1_canon,Write below binary dir,9,0.995,361.1045963982861,unique,5770,26,9,2,15,46,5,7,7
+P1_canon,Contact K8S API Server From Container,0,0.95,243.10237182015248,event,14077,1737,8246,16,8,116,11,2,17
+P1_canon,Contact K8S API Server From Container,0,0.95,243.10237182015248,unique,5627,5,821,15,8,100,5,1,14
+P1_canon,Contact K8S API Server From Container,0,0.975,339.24581735723984,event,14078,4280,5702,19,16,105,11,2,17
+P1_canon,Contact K8S API Server From Container,0,0.975,339.24581735723984,unique,5628,331,494,18,16,89,5,1,14
+P1_canon,Contact K8S API Server From Container,0,0.99,616.6480602131209,event,14081,7654,2325,22,96,22,11,17,2
+P1_canon,Contact K8S API Server From Container,0,0.99,616.6480602131209,unique,5631,816,6,21,81,21,5,13,2
+P1_canon,Contact K8S API Server From Container,0,0.995,741.4896007049705,event,14081,9068,911,22,115,3,11,19,0
+P1_canon,Contact K8S API Server From Container,0,0.995,741.4896007049705,unique,5631,819,3,21,99,3,5,15,0
+P1_canon,Contact K8S API Server From Container,1,0.95,348.63976685162663,event,11744,98,13,10,41,27,19,5,6
+P1_canon,Contact K8S API Server From Container,1,0.95,348.63976685162663,unique,5437,84,7,10,34,17,11,5,4
+P1_canon,Contact K8S API Server From Container,1,0.975,517.4899035429323,event,11744,111,0,11,64,3,19,11,0
+P1_canon,Contact K8S API Server From Container,1,0.975,517.4899035429323,unique,5437,91,0,11,49,1,11,9,0
+P1_canon,Contact K8S API Server From Container,1,0.99,541.5708326028955,event,11744,111,0,11,67,0,19,11,0
+P1_canon,Contact K8S API Server From Container,1,0.99,541.5708326028955,unique,5437,91,0,11,50,0,11,9,0
+P1_canon,Contact K8S API Server From Container,1,0.995,541.5708326028955,event,11744,111,0,11,67,0,19,11,0
+P1_canon,Contact K8S API Server From Container,1,0.995,541.5708326028955,unique,5437,91,0,11,50,0,11,9,0
+P1_canon,Contact K8S API Server From Container,2,0.95,810.3231723150213,event,12066,135,15,7,60,4,15,10,5
+P1_canon,Contact K8S API Server From Container,2,0.95,810.3231723150213,unique,5748,29,15,7,52,3,7,8,5
+P1_canon,Contact K8S API Server From Container,2,0.975,810.3231723150213,event,12066,135,15,7,60,4,15,10,5
+P1_canon,Contact K8S API Server From Container,2,0.975,810.3231723150213,unique,5748,29,15,7,52,3,7,8,5
+P1_canon,Contact K8S API Server From Container,2,0.99,1045.3400571263282,event,12066,150,0,7,64,0,15,15,0
+P1_canon,Contact K8S API Server From Container,2,0.99,1045.3400571263282,unique,5748,44,0,7,55,0,7,13,0
+P1_canon,Contact K8S API Server From Container,2,0.995,1045.3400571263282,event,12066,150,0,7,64,0,15,15,0
+P1_canon,Contact K8S API Server From Container,2,0.995,1045.3400571263282,unique,5748,44,0,7,55,0,7,13,0
+P1_canon,Contact K8S API Server From Container,3,0.95,24.425016856451574,event,11552,0,12490,2,0,127,0,0,30
+P1_canon,Contact K8S API Server From Container,3,0.95,24.425016856451574,unique,5277,0,1019,2,0,112,0,0,20
+P1_canon,Contact K8S API Server From Container,3,0.975,25.165142675379307,event,11657,0,12385,2,0,127,0,0,30
+P1_canon,Contact K8S API Server From Container,3,0.975,25.165142675379307,unique,5382,0,914,2,0,112,0,0,20
+P1_canon,Contact K8S API Server From Container,3,0.99,182.81914160633647,event,18155,0,5887,33,4,92,16,0,14
+P1_canon,Contact K8S API Server From Container,3,0.99,182.81914160633647,unique,5785,0,511,31,4,79,9,0,11
+P1_canon,Contact K8S API Server From Container,3,0.995,266.8548263392569,event,20195,2031,1816,48,43,38,18,2,10
+P1_canon,Contact K8S API Server From Container,3,0.995,266.8548263392569,unique,5788,12,496,46,33,35,10,2,8
+P1_canon,Contact K8S API Server From Container,4,0.95,30.173063603121623,event,11501,0,12573,0,0,146,0,0,30
+P1_canon,Contact K8S API Server From Container,4,0.95,30.173063603121623,unique,5286,0,1103,0,0,122,0,0,20
+P1_canon,Contact K8S API Server From Container,4,0.975,31.424701554080933,event,11696,0,12378,0,0,146,0,0,30
+P1_canon,Contact K8S API Server From Container,4,0.975,31.424701554080933,unique,5481,0,908,0,0,122,0,0,20
+P1_canon,Contact K8S API Server From Container,4,0.99,188.723703227141,event,13367,969,9738,9,2,135,2,1,27
+P1_canon,Contact K8S API Server From Container,4,0.99,188.723703227141,unique,5872,1,516,8,2,112,1,1,18
+P1_canon,Contact K8S API Server From Container,4,0.995,459.4471846619412,event,17712,5252,1110,29,46,71,14,15,1
+P1_canon,Contact K8S API Server From Container,4,0.995,459.4471846619412,unique,6345,28,16,28,42,52,12,7,1
+P1_canon,Contact K8S API Server From Container,5,0.95,37.94954977967843,event,11625,0,218,0,0,85,2,0,28
+P1_canon,Contact K8S API Server From Container,5,0.95,37.94954977967843,unique,5433,0,163,0,0,69,1,0,19
+P1_canon,Contact K8S API Server From Container,5,0.975,39.06754723808053,event,11683,0,160,0,0,85,2,0,28
+P1_canon,Contact K8S API Server From Container,5,0.975,39.06754723808053,unique,5491,0,105,0,0,69,1,0,19
+P1_canon,Contact K8S API Server From Container,5,0.99,147.5020329018434,event,11791,0,52,4,1,80,9,2,19
+P1_canon,Contact K8S API Server From Container,5,0.99,147.5020329018434,unique,5559,0,37,4,1,64,3,2,15
+P1_canon,Contact K8S API Server From Container,5,0.995,374.3840993050271,event,11792,23,28,8,41,36,10,9,11
+P1_canon,Contact K8S API Server From Container,5,0.995,374.3840993050271,unique,5560,14,22,8,34,27,4,7,9
+P1_canon,Contact K8S API Server From Container,6,0.95,25.186079496628437,event,11510,0,336,0,0,79,0,0,30
+P1_canon,Contact K8S API Server From Container,6,0.95,25.186079496628437,unique,5347,0,284,0,0,68,0,0,20
+P1_canon,Contact K8S API Server From Container,6,0.975,25.845379489470815,event,11637,0,209,0,0,79,0,0,30
+P1_canon,Contact K8S API Server From Container,6,0.975,25.845379489470815,unique,5474,0,157,0,0,68,0,0,20
+P1_canon,Contact K8S API Server From Container,6,0.99,282.82743995011896,event,11807,1,38,4,8,67,22,2,6
+P1_canon,Contact K8S API Server From Container,6,0.99,282.82743995011896,unique,5600,1,30,4,8,56,13,1,6
+P1_canon,Contact K8S API Server From Container,6,0.995,426.1076074990872,event,11820,11,15,5,46,28,23,5,2
+P1_canon,Contact K8S API Server From Container,6,0.995,426.1076074990872,unique,5608,11,12,5,37,26,14,4,2
+P1_canon,Contact K8S API Server From Container,7,0.95,32.65582982121179,event,11654,0,599,0,0,81,0,0,30
+P1_canon,Contact K8S API Server From Container,7,0.95,32.65582982121179,unique,5438,0,333,0,0,68,0,0,20
+P1_canon,Contact K8S API Server From Container,7,0.975,102.78201357923255,event,12020,0,233,0,0,81,10,0,20
+P1_canon,Contact K8S API Server From Container,7,0.975,102.78201357923255,unique,5662,0,109,0,0,68,9,0,11
+P1_canon,Contact K8S API Server From Container,7,0.99,114.50662392257115,event,12155,0,98,1,0,80,10,0,20
+P1_canon,Contact K8S API Server From Container,7,0.99,114.50662392257115,unique,5732,0,39,1,0,67,9,0,11
+P1_canon,Contact K8S API Server From Container,7,0.995,417.678411149967,event,12207,24,22,12,41,28,27,3,0
+P1_canon,Contact K8S API Server From Container,7,0.995,417.678411149967,unique,5739,16,16,12,35,21,17,3,0
+P1_canon,Contact K8S API Server From Container,8,0.95,24.0885251265708,event,11479,0,347,0,0,103,0,0,30
+P1_canon,Contact K8S API Server From Container,8,0.95,24.0885251265708,unique,5222,0,289,0,0,74,0,0,20
+P1_canon,Contact K8S API Server From Container,8,0.975,24.611506209029415,event,11605,0,221,0,0,103,0,0,30
+P1_canon,Contact K8S API Server From Container,8,0.975,24.611506209029415,unique,5348,0,163,0,0,74,0,0,20
+P1_canon,Contact K8S API Server From Container,8,0.99,311.8679767723942,event,11785,0,41,1,0,102,0,6,24
+P1_canon,Contact K8S API Server From Container,8,0.99,311.8679767723942,unique,5478,0,33,1,0,73,0,1,19
+P1_canon,Contact K8S API Server From Container,8,0.995,424.9913184455961,event,11785,23,18,1,15,87,0,14,16
+P1_canon,Contact K8S API Server From Container,8,0.995,424.9913184455961,unique,5478,18,15,1,12,61,0,7,13
+P1_canon,Contact K8S API Server From Container,9,0.95,22.909148075144792,event,11418,0,792,0,0,78,0,0,30
+P1_canon,Contact K8S API Server From Container,9,0.95,22.909148075144792,unique,5319,0,486,0,0,65,0,0,20
+P1_canon,Contact K8S API Server From Container,9,0.975,24.184297863787673,event,11657,0,553,0,0,78,2,0,28
+P1_canon,Contact K8S API Server From Container,9,0.975,24.184297863787673,unique,5530,0,275,0,0,65,1,0,19
+P1_canon,Contact K8S API Server From Container,9,0.99,217.9647966633549,event,12096,49,65,1,10,67,7,12,11
+P1_canon,Contact K8S API Server From Container,9,0.99,217.9647966633549,unique,5757,4,44,1,9,55,6,5,9
+P1_canon,Contact K8S API Server From Container,9,0.995,322.27566009975095,event,12102,72,36,1,29,48,10,12,8
+P1_canon,Contact K8S API Server From Container,9,0.995,322.27566009975095,unique,5760,15,30,1,24,40,7,5,8

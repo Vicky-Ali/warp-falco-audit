@@ -1,0 +1,163 @@
+WARP follow-up analysis (P1_canon), from per-alert score dumps in results_merged/followup_run/scores
+runs: 60 (scenario, seed) pairs; scenarios: ['Contact K8S API Server From Container', 'Launch Privileged Container', 'Launch Sensitive Mount Container', 'Modify binary dirs', 'Write below binary dir', 'Write below root']
+mean +- s.d. over (scenario, seed) pairs unless stated. ho = held-out attacks, katt = known-test
+attacks, kben = known-test benign. 'unique' = one row per unique model-input text.
+
+0. Re-run vs finished grid (AUROC, ho vs all known-test = Table 4 definition)
+   method          level      n            re-run          finished  max|diff|
+   deep_knn        event     60    0.622 +- 0.194    0.622 +- 0.194     0.0000
+   deep_knn        unique    60    0.984 +- 0.021    0.984 +- 0.021     0.0000
+   energy          event     60    0.774 +- 0.219    0.774 +- 0.219     0.0000
+   energy          unique    60    0.840 +- 0.170    0.840 +- 0.170     0.0000
+   iforest         event     60    0.768 +- 0.191    0.768 +- 0.191     0.0000
+   iforest         unique    60    0.843 +- 0.165    0.843 +- 0.165     0.0000
+   msp             event     60    0.792 +- 0.192    0.792 +- 0.192     0.0000
+   msp             unique    60    0.858 +- 0.136    0.858 +- 0.136     0.0000
+   ours            event     60    0.947 +- 0.087    0.947 +- 0.087     0.0000
+   ours            unique    60    0.972 +- 0.027    0.972 +- 0.027     0.0000
+   ours_no_ssl     event     30    0.890 +- 0.119    0.890 +- 0.119     0.0000
+   ours_no_ssl     unique    30    0.965 +- 0.035    0.965 +- 0.035     0.0000
+   ours_pooled_cov event     60    0.946 +- 0.088    0.946 +- 0.088     0.0000
+   ours_pooled_cov unique    60    0.972 +- 0.027    0.972 +- 0.027     0.0000
+   template        event     60    0.791 +- 0.180    0.791 +- 0.180     0.0000
+   template        unique    60    0.785 +- 0.169    0.785 +- 0.169     0.0000
+   tfidf_nn        event     60    0.545 +- 0.109    0.545 +- 0.109     0.0000
+   tfidf_nn        unique    60    0.076 +- 0.033    0.076 +- 0.033     0.0000
+
+1. Open-set AUROC by comparison set (unique alerts)
+   unique texts per run: ho 136.7 +- 167.3, katt 62.1 +- 28.2, kben 5878.2 +- 347.2
+   texts shared by a held-out and a known-test alert: total 596 over all runs (counted as ho); texts with both a known attack and a benign alert: 63 (counted as katt)
+   method         n    (a) ho vs katt    (b) ho vs kben     (c) ho vs all
+   template      60    0.692 +- 0.186    0.786 +- 0.170    0.785 +- 0.169
+   tfidf_nn      60    0.594 +- 0.124    0.071 +- 0.032    0.076 +- 0.033
+   iforest       60    0.730 +- 0.189    0.845 +- 0.166    0.843 +- 0.165
+   msp           60    0.661 +- 0.176    0.860 +- 0.136    0.858 +- 0.136
+   energy        60    0.660 +- 0.174    0.842 +- 0.171    0.840 +- 0.170
+   deep_knn      60    0.541 +- 0.131    0.989 +- 0.021    0.984 +- 0.021
+   ours_noSSL    30    0.589 +- 0.185    0.970 +- 0.034    0.965 +- 0.035
+   ours          60    0.422 +- 0.154    0.978 +- 0.026    0.972 +- 0.027
+
+   (a) ho vs katt per scenario (n = seeds)
+   scenario                                  n            ours        deep_knn        template
+   Contact K8S API Server From Container    10  0.398 +- 0.157  0.564 +- 0.221  0.831 +- 0.091
+   Launch Privileged Container              10  0.481 +- 0.114  0.505 +- 0.091  0.450 +- 0.064
+   Launch Sensitive Mount Container         10  0.451 +- 0.061  0.488 +- 0.038  0.459 +- 0.031
+   Modify binary dirs                       10  0.368 +- 0.185  0.545 +- 0.129  0.795 +- 0.101
+   Write below binary dir                   10  0.444 +- 0.173  0.567 +- 0.152  0.786 +- 0.088
+   Write below root                         10  0.394 +- 0.200  0.576 +- 0.087  0.831 +- 0.071
+
+   Paired Wilcoxon on (a), ours vs baseline over (scenario, seed) pairs, Holm over 7 comparisons
+   comparison                 n  mean diff        W          p     p_holm
+   ours vs template          60     -0.270    155.0   2.21e-08   1.33e-07
+   ours vs tfidf_nn          60     -0.172    235.0   5.56e-07   1.67e-06
+   ours vs iforest           60     -0.308    126.0   6.31e-09   4.42e-08
+   ours vs msp               60     -0.238    212.0   2.28e-07   9.11e-07
+   ours vs energy            60     -0.237    204.0   1.66e-07   8.29e-07
+   ours vs deep_knn          60     -0.118    414.0   2.26e-04   4.52e-04
+   ours vs ours_noSSL        30     -0.083    166.0   1.77e-01   1.77e-01
+
+2. Three-state decision at q=0.95 (theta = 0.95-quantile of validation novelty)
+   rule: unknown if N > theta, else known attack if C >= 0.5, else benign
+   [unique]  true class       n/run        -> unknown   -> known attack         -> benign   pooled shares unk/known/ben
+             ho               136.7    0.871 +- 0.274    0.048 +- 0.124    0.081 +- 0.162   0.873/0.053/0.074
+             katt              62.1    0.863 +- 0.302    0.100 +- 0.254    0.037 +- 0.066   0.871/0.094/0.035
+             kben            5878.2    0.092 +- 0.067    0.001 +- 0.004    0.907 +- 0.066   0.095/0.001/0.904
+   [event]  true class       n/run        -> unknown   -> known attack         -> benign   pooled shares unk/known/ben
+             ho               227.3    0.872 +- 0.270    0.040 +- 0.106    0.088 +- 0.179   0.858/0.053/0.088
+             katt              83.2    0.872 +- 0.293    0.101 +- 0.257    0.027 +- 0.047   0.885/0.088/0.027
+             kben           15623.4    0.132 +- 0.189    0.004 +- 0.013    0.864 +- 0.192   0.183/0.005/0.812
+
+3. Triage, event level (all rankings recomputed from the dumps, 100 random tie-break permutations)
+   P@K = attack precision@K, attR@K = attack recall@K, unsR@K = unseen recall@K over all alerts,
+   unsR_att@K = unseen recall@K when ONLY attack alerts are ranked, nDCG@K (attack = 1).
+   falco_priority = severity then recency; falco_priority_randtie = severity, ties at random.
+   K=10
+   ranking                              P@K          attR@K          unsR@K      unsR_att@K          nDCG@K
+   random                    0.022 +- 0.022  0.001 +- 0.000  0.001 +- 0.000  0.054 +- 0.028  0.022 +- 0.022
+   falco_priority            1.000 +- 0.000  0.055 +- 0.028  0.023 +- 0.025  0.023 +- 0.025  1.000 +- 0.000
+   falco_priority_randtie    0.987 +- 0.050  0.053 +- 0.027  0.019 +- 0.021  0.021 +- 0.021  0.992 +- 0.033
+   C                         0.998 +- 0.013  0.054 +- 0.028  0.017 +- 0.021  0.018 +- 0.021  0.999 +- 0.009
+   N                         0.605 +- 0.345  0.032 +- 0.025  0.027 +- 0.041  0.056 +- 0.061  0.616 +- 0.348
+   I                         0.006 +- 0.003  0.000 +- 0.000  0.000 +- 0.000  0.021 +- 0.015  0.006 +- 0.004
+   C+N                       0.943 +- 0.158  0.051 +- 0.028  0.020 +- 0.024  0.027 +- 0.037  0.944 +- 0.150
+   C+I                       0.998 +- 0.013  0.054 +- 0.028  0.019 +- 0.021  0.020 +- 0.022  0.999 +- 0.008
+   N+I                       0.963 +- 0.106  0.052 +- 0.027  0.020 +- 0.019  0.021 +- 0.020  0.959 +- 0.119
+   C+N+I                     0.988 +- 0.052  0.054 +- 0.027  0.020 +- 0.020  0.021 +- 0.022  0.992 +- 0.035
+   C+N+I_valtuned            1.000 +- 0.000  0.055 +- 0.028  0.017 +- 0.020  0.017 +- 0.020  1.000 +- 0.000
+   K=25
+   ranking                              P@K          attR@K          unsR@K      unsR_att@K          nDCG@K
+   random                    0.021 +- 0.021  0.002 +- 0.001  0.002 +- 0.001  0.136 +- 0.070  0.022 +- 0.021
+   falco_priority            0.987 +- 0.053  0.134 +- 0.070  0.154 +- 0.150  0.154 +- 0.150  0.991 +- 0.036
+   falco_priority_randtie    0.863 +- 0.200  0.110 +- 0.056  0.075 +- 0.081  0.109 +- 0.094  0.901 +- 0.145
+   C                         0.997 +- 0.012  0.136 +- 0.070  0.047 +- 0.045  0.047 +- 0.045  0.998 +- 0.010
+   N                         0.585 +- 0.309  0.078 +- 0.058  0.071 +- 0.085  0.129 +- 0.117  0.595 +- 0.313
+   I                         0.006 +- 0.003  0.001 +- 0.000  0.000 +- 0.000  0.053 +- 0.038  0.006 +- 0.003
+   C+N                       0.934 +- 0.183  0.125 +- 0.070  0.051 +- 0.047  0.065 +- 0.064  0.937 +- 0.164
+   C+I                       0.972 +- 0.098  0.131 +- 0.068  0.050 +- 0.041  0.056 +- 0.064  0.980 +- 0.072
+   N+I                       0.975 +- 0.046  0.133 +- 0.068  0.055 +- 0.040  0.057 +- 0.040  0.970 +- 0.067
+   C+N+I                     0.965 +- 0.102  0.130 +- 0.066  0.052 +- 0.043  0.059 +- 0.069  0.974 +- 0.077
+   C+N+I_valtuned            0.997 +- 0.016  0.136 +- 0.070  0.051 +- 0.045  0.051 +- 0.045  0.998 +- 0.013
+   K=50
+   ranking                              P@K          attR@K          unsR@K      unsR_att@K          nDCG@K
+   random                    0.021 +- 0.021  0.004 +- 0.001  0.004 +- 0.001  0.273 +- 0.140  0.021 +- 0.021
+   falco_priority            0.925 +- 0.166  0.248 +- 0.137  0.398 +- 0.384  0.424 +- 0.370  0.944 +- 0.125
+   falco_priority_randtie    0.717 +- 0.288  0.178 +- 0.120  0.165 +- 0.197  0.297 +- 0.241  0.780 +- 0.228
+   C                         0.959 +- 0.075  0.257 +- 0.129  0.101 +- 0.086  0.109 +- 0.090  0.970 +- 0.054
+   N                         0.586 +- 0.285  0.156 +- 0.111  0.136 +- 0.130  0.236 +- 0.161  0.593 +- 0.283
+   I                         0.006 +- 0.003  0.001 +- 0.001  0.001 +- 0.001  0.164 +- 0.086  0.006 +- 0.003
+   C+N                       0.903 +- 0.197  0.239 +- 0.133  0.110 +- 0.092  0.128 +- 0.105  0.914 +- 0.175
+   C+I                       0.891 +- 0.139  0.230 +- 0.104  0.116 +- 0.096  0.148 +- 0.116  0.919 +- 0.106
+   N+I                       0.869 +- 0.134  0.223 +- 0.098  0.103 +- 0.086  0.158 +- 0.097  0.896 +- 0.102
+   C+N+I                     0.885 +- 0.144  0.228 +- 0.102  0.118 +- 0.101  0.151 +- 0.114  0.913 +- 0.111
+   C+N+I_valtuned            0.947 +- 0.093  0.252 +- 0.123  0.109 +- 0.088  0.119 +- 0.095  0.961 +- 0.067
+   K=100
+   ranking                              P@K          attR@K          unsR@K      unsR_att@K          nDCG@K
+   random                    0.021 +- 0.022  0.007 +- 0.002  0.007 +- 0.002  0.545 +- 0.280  0.021 +- 0.022
+   falco_priority            0.745 +- 0.269  0.382 +- 0.245  0.515 +- 0.392  0.637 +- 0.354  0.800 +- 0.216
+   falco_priority_randtie    0.609 +- 0.348  0.296 +- 0.244  0.301 +- 0.319  0.590 +- 0.343  0.673 +- 0.295
+   C                         0.828 +- 0.183  0.420 +- 0.192  0.238 +- 0.175  0.464 +- 0.259  0.867 +- 0.143
+   N                         0.588 +- 0.284  0.308 +- 0.213  0.242 +- 0.171  0.477 +- 0.237  0.591 +- 0.272
+   I                         0.006 +- 0.003  0.003 +- 0.001  0.002 +- 0.001  0.521 +- 0.314  0.006 +- 0.003
+   C+N                       0.799 +- 0.216  0.403 +- 0.198  0.234 +- 0.171  0.463 +- 0.256  0.831 +- 0.189
+   C+I                       0.722 +- 0.231  0.346 +- 0.136  0.230 +- 0.176  0.441 +- 0.254  0.779 +- 0.186
+   N+I                       0.661 +- 0.267  0.301 +- 0.116  0.184 +- 0.180  0.500 +- 0.299  0.727 +- 0.214
+   C+N+I                     0.727 +- 0.222  0.351 +- 0.138  0.232 +- 0.177  0.440 +- 0.249  0.782 +- 0.180
+   C+N+I_valtuned            0.806 +- 0.206  0.400 +- 0.179  0.235 +- 0.177  0.455 +- 0.263  0.849 +- 0.162
+
+4. Severity leak check (Falco 'Critical' only on attacks, 'Notice'/'Debug' only on benign; e0_report.txt)
+   test set per run: 15934 +- 5601 alerts, 310.6 +- 305.4 attacks, 36.5 +- 39.0 Critical (of which held-out 26.2 +- 39.0); Critical alerts that are attacks: 2188/2188
+   AUROC of the Falco priority alone as attack-vs-benign score (test set): 0.928 +- 0.099
+   falco_priority           #Critical in top-25: 18.48 +- 6.90  (share 0.739); attack P@25 0.987 +- 0.053; unseen R@25 0.154 +- 0.150; nDCG@25 0.991 +- 0.036
+   falco_priority_randtie   #Critical in top-25: 18.48 +- 6.90  (share 0.739); attack P@25 0.863 +- 0.200; unseen R@25 0.075 +- 0.081; nDCG@25 0.901 +- 0.145
+   #Critical in top-25 per scenario (severity then recency / random ties):
+     Contact K8S API Server From Container     12.60 /  12.60   (Critical in test set: 12.6)
+     Launch Privileged Container               24.40 /  24.40   (Critical in test set: 28.1)
+     Launch Sensitive Mount Container          25.00 /  25.00   (Critical in test set: 33.7)
+     Modify binary dirs                        11.30 /  11.30   (Critical in test set: 11.3)
+     Write below binary dir                    12.60 /  12.60   (Critical in test set: 12.6)
+     Write below root                          25.00 /  25.00   (Critical in test set: 120.5)
+   falco_priority with random severity ties, all K: see item 3 rows 'falco_priority_randtie'.
+
+5. TF-IDF nearest neighbour: distance = 1 - max cosine similarity to any TRAIN text (higher = more novel)
+   consistency: max |stored score - (1 - recomputed NN similarity)| = 5.00e-11
+   event AUROC (ho vs all known-test), recomputed: 0.545 +- 0.109; with the sign flipped: 0.455 +- 0.109
+   [unique] class     mean NN distance   share dist=0 (exact copy)    share NN is attack
+            ho        0.1100 +- 0.0176              0.175 +- 0.140        0.605 +- 0.370
+            katt      0.0802 +- 0.0255              0.262 +- 0.120        0.853 +- 0.168
+            kben      0.3645 +- 0.0243              0.007 +- 0.006        0.084 +- 0.029
+   [event] class     mean NN distance   share dist=0 (exact copy)    share NN is attack
+            ho        0.1013 +- 0.0213              0.234 +- 0.201        0.615 +- 0.397
+            katt      0.0624 +- 0.0169              0.441 +- 0.096        0.873 +- 0.165
+            kben      0.1509 +- 0.0394              0.560 +- 0.096        0.035 +- 0.015
+   per scenario, unique: mean NN distance ho / katt / kben
+     Contact K8S API Server From Container    0.1329 / 0.0632 / 0.3779
+     Launch Privileged Container              0.0985 / 0.1069 / 0.3362
+     Launch Sensitive Mount Container         0.0871 / 0.1091 / 0.3362
+     Modify binary dirs                       0.1027 / 0.0609 / 0.3776
+     Write below binary dir                   0.1251 / 0.0640 / 0.3779
+     Write below root                         0.1140 / 0.0769 / 0.3814
+   sign check: score = 1 - NN cosine (max diff 5.0e-11), AUROC uses higher = more novel.
+   unique AUROC tfidf_nn: (a) vs katt 0.594 +- 0.124, (b) vs kben 0.071 +- 0.032, (c) vs all 0.076 +- 0.033
+   unique mean NN distance: ho 0.1100 vs kben 0.3645 -> held-out attacks are CLOSER to training text than known-test benign alerts; vs katt 0.0802 -> farther.
+   verdict: no sign error; (c) is dominated by benign alerts, which are farther from the training set than the held-out attacks (held-out attacks near-copy benign training alerts, audit_findings.txt A).
+

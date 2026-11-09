@@ -1,0 +1,26 @@
+# data (WARP release and the rebuilt CSV are not redistributed)
+data/
+/*.csv
+*.zip
+*.npz
+
+# run outputs: grids, per-alert score dumps, logs
+runs/
+scores/
+*.csv.gz
+*.log
+nohup.out
+
+# models
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# Python / environments / IDE
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/

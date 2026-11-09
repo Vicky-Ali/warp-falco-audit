@@ -1,0 +1,7 @@
+# Python 3.12.3. Versions of the environment that produced results/.
+# torch 2.9.0 was the CUDA 12.8 build (2.9.0+cu128); see README for the install command.
+numpy==2.3.5
+pandas==2.3.3
+scikit-learn==1.7.2
+scipy==1.16.2
+torch==2.9.0
